@@ -35,18 +35,60 @@
     "text": "References\n[1] Kinda Khawam et al. “Edge Learning as a Hedonic Game in LoRaWAN”. ICC 2023 - IEEE International Conference on Communications. 2023.\n[2] Tareq Si Salem et al. “Towards inference delivery networks: distributing machine learning with optimality guarantees.” In: 19th Mediterranean Communication and Computer Networking Conference (MEDCOMNET 2021). Ibiza (virtual), Spain: IEEE, June 2021, pp. 1–8.\n[3] Wassim Seifeddine, Cédric Adjih, and Nadjib Achir. “Dynamic Hierarchical Neural Network Offloading in IoT Edge Networks.” In: PEMWN 2021 - 10th IFIP International Conference on Performance Evaluation and Modeling in Wireless and Wired Networks. Ottawa / Virtual, Canada: IEEE, Nov. 2021, pp. 1–6.\n[4] Surat Teerapittayanon, Bradley McDanel, and Hsiang-Tsung Kung. “Branchynet: Fast inference via early exiting from deep neural networks”. In: 2016 23rd International Conference on Pattern Recognition (ICPR). IEEE, 2016, pp. 2464-2469\n[5] S. Teerapittayanon, B. McDanel, and H. T. Kung. “Distributed Deep Neural Networks Over the Cloud, the Edge and End Devices”. In: 2017 IEEE 37th International Conference on Distributed Computing Systems (ICDCS). ISSN: 1063-6927. June 2017, pp. 328–339.\n[6] Yoshitomo Matsubara, Marco Levorato, and Francesco Restuccia. “Split Computing and Early Exiting for Deep Learning Applications: Survey and Research Challenges”. In: ACM Computing Surveys 55.5 (Dec. 2022), 90:1–90:30. issn:0360-0300.\n[7] Yoshitomo Matsubara et al. “BottleFit: Learning Compressed Representations in Deep Neural Networks for Effective and Efficient Split Computing”. English. In: IEEE Computer Society, June 2022, pp. 337–346. isbn: 978-1-66540-876-9.\n[8] Gabriele Castellano et al. “Regularized Bottleneck with Early Labeling”. In: ITC 2022 - 34th International Teletraffic Congress. Shenzhen, China, Sept. 2022.\n[9] Ira Cohen and Moises Goldszmidt. “Properties and benefits of calibrated classifiers”. In: European Conference on Principles of Data Mining and Knowledge Discovery. Springer, 2004, pp. 125–136."
   },
   {
-    "objectID": "news/index.html",
-    "href": "news/index.html",
-    "title": "News",
+    "objectID": "news/Esorics2026/index.html",
+    "href": "news/Esorics2026/index.html",
+    "title": "Paper accepted at ESORICS 2026",
     "section": "",
-    "text": "Paper accepted at ESORICS 2026\n\n\nHow Behavioral Exposure Reveals Privacy Risks Beyond Location Uniqueness\n\n\n\n\n\nJul 21, 2026\n\n\nLucas G. S. Félix and Anne Josiane Kouam and Aline C. Viana and Nadjib Achir and Jussara M. Almeida\n\n\n\n\n\n\n\n\n\n\n\n\nPaper accepted at LCN 2026\n\n\nLIQOS-ViT: Learned Importance guided Quantization with Outlier awareness for Split inference ViTs\n\n\n\n\n\nJul 21, 2026\n\n\nAmira Dhaouadi and Cédric Adjih and Nadjib Achir\n\n\n\n\n\n\n\n\n\n\n\n\nPostDoc Position @NOKIA Bell Labs, @TRiBE/NEO-INRIA\n\n\nModel placement in inference delivery networks\n\n\n\n\n\nFeb 26, 2026\n\n\nNadjib Achir\n\n\n\n\n\nNo matching items"
+    "text": "Our paper “How Behavioral Exposure Reveals Privacy Risks Beyond Location Uniqueness” has been accepted at ESORICS 2026, the 31st European Symposium on Research in Computer Security, to be held in Rome, Italy, September 14-18, 2026.\nIndividual-level mobility data enables valuable applications but raises significant privacy risks due to the distinctive nature of human mobility and susceptibility to identification. Existing work on quantifying user exposure focuses on location-based and spatio-temporal distinctiveness, emphasizing visited places and trajectory uniqueness. In this paper, we propose a complementary perspective based on persistent mobility behaviors, such as routines and mobility preferences, which can make users distinctive beyond raw locations. We introduce HEXPOSE (Hyperbox-based Exposure in a Mobility Behavioral Space), a framework that represents users in a multidimensional behavioral space and defines individualized indistinguishability regions to quantify exposure. Through empirical analysis of two large-scale real-world cellular datasets, we show that behavioral exposure reveals vulnerable users and patterns that are not captured by state-of-the-art location-based approaches.\nThe paper is available here."
   },
   {
-    "objectID": "projects/index.html",
-    "href": "projects/index.html",
-    "title": "Projects",
+    "objectID": "news/Esorics2026/index.html#description",
+    "href": "news/Esorics2026/index.html#description",
+    "title": "Paper accepted at ESORICS 2026",
     "section": "",
-    "text": "NAI – Networks Architecture & Infrastructure and Networks, Cloud, & Sensing Convergence\n\n\n\n2023-07-01 -- 2029-06-30\n\n\n\nThe NAI project designs agile, resource-efficient architectures that merge network, cloud, and sensing capabilities for 5G and 6G. It enables a seamless continuum from edge devices to data centers using advanced orchestration, network slicing, and non-terrestrial integration. This framework supports diverse high-performance applications like Industry 4.0, smart mobility, and digital twins.\n\n\n\n\n\n\n\n\n\n\n\n\nFITNESS – From IoT breakthroughs to Network Enhanced ServiceS\n\n\n\n2023-07-01 -- 2029-06-30\n\n\n\nThe FITNESS project develops innovative IoT solutions by optimizing elementary building blocks for massive connectivity, Industry 4.0, and connected transport. It focuses on critical technical constraints such as ultra-low power consumption, high security, and low latency for mission-critical vehicular applications. By ensuring the coexistence of 5G and post-5G protocols, it enables a robust and scalable ecosystem for future digital services.\n\n\n\n\n\n\n\n\n\n\n\n\nMob Sci-Dat Factory\n\n\nThe Mob Sci-Dat Factory builds a shared digital infrastructure to process and analyze heterogeneous mobility data for people and goods. It provides a secure cloud platform with open-source tools to support sustainable decision-making and data sovereignty in French research. This factory aims to unify scientific communities to accelerate the transition toward greener, multimodal transport systems.\n\n\n\n\n\n\n\n\n\n\n\n\nMITIK – Mobility and contact traces from non-intrusive passive measurements\n\n\nThe MITIK project utilizes passive wireless sensors to capture spatiotemporal activity and contact traces from mobile devices without intruding on user privacy. It develops advanced methods for context-aware deployment, data anonymization, and the reconstruction of individual trajectories to model human mobility. This research enables a better understanding of social interactions and spatial usage through scientifically rigorous data collection.\n\n\n\n\n\nNo matching items"
+    "text": "Our paper “How Behavioral Exposure Reveals Privacy Risks Beyond Location Uniqueness” has been accepted at ESORICS 2026, the 31st European Symposium on Research in Computer Security, to be held in Rome, Italy, September 14-18, 2026.\nIndividual-level mobility data enables valuable applications but raises significant privacy risks due to the distinctive nature of human mobility and susceptibility to identification. Existing work on quantifying user exposure focuses on location-based and spatio-temporal distinctiveness, emphasizing visited places and trajectory uniqueness. In this paper, we propose a complementary perspective based on persistent mobility behaviors, such as routines and mobility preferences, which can make users distinctive beyond raw locations. We introduce HEXPOSE (Hyperbox-based Exposure in a Mobility Behavioral Space), a framework that represents users in a multidimensional behavioral space and defines individualized indistinguishability regions to quantify exposure. Through empirical analysis of two large-scale real-world cellular datasets, we show that behavioral exposure reveals vulnerable users and patterns that are not captured by state-of-the-art location-based approaches.\nThe paper is available here."
+  },
+  {
+    "objectID": "news/Esorics2026/index.html#collaboration",
+    "href": "news/Esorics2026/index.html#collaboration",
+    "title": "Paper accepted at ESORICS 2026",
+    "section": "Collaboration",
+    "text": "Collaboration\nThis is joint work with Lucas G. S. Félix, Anne Josiane Kouam, Aline C. Viana, and Jussara M. Almeida, in collaboration with the TRiBE team (Inria) and the Universidade Federal de Minas Gerais (UFMG), Brazil."
+  },
+  {
+    "objectID": "news/Esorics2026/index.html#context",
+    "href": "news/Esorics2026/index.html#context",
+    "title": "Paper accepted at ESORICS 2026",
+    "section": "Context",
+    "text": "Context\nThis work was carried out at Inria."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Nadjib Achir",
+    "section": "",
+    "text": "Date\n\n\nTitle\n\n\n\n\n\n\nJul 21, 2026\n\n\nPaper accepted at ESORICS 2026\n\n\n\n\nJul 21, 2026\n\n\nPaper accepted at LCN 2026\n\n\n\n\nFeb 26, 2026\n\n\nPostDoc Position @NOKIA Bell Labs, @TRiBE/NEO-INRIA\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#news",
+    "href": "index.html#news",
+    "title": "Nadjib Achir",
+    "section": "",
+    "text": "Date\n\n\nTitle\n\n\n\n\n\n\nJul 21, 2026\n\n\nPaper accepted at ESORICS 2026\n\n\n\n\nJul 21, 2026\n\n\nPaper accepted at LCN 2026\n\n\n\n\nFeb 26, 2026\n\n\nPostDoc Position @NOKIA Bell Labs, @TRiBE/NEO-INRIA\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#bio",
+    "href": "index.html#bio",
+    "title": "Nadjib Achir",
+    "section": "Bio",
+    "text": "Bio\nI am a researcher (HDR) at Inria, and a member of the TRiBE team at Inria Saclay.\nI was an Associate Professor (HDR) at Université Sorbonne Paris Nord from 2004 to 2024, where I was fully dedicated to the Engineering School and contributed to training in telecommunications and networks, including responsibilities within the SupGalilée engineering school. Since September 2024, I have joined Inria as a full-time researcher.\nMy recent research work focuses on two complementary directions: (i) collecting and analyzing mobility data, especially through measurements enabled by wireless networks (ii) resource allocation and computation offloading at the edge, to support ultra-responsive applications with strong latency and compute constraints. (iii) Edge AI, where I study how to bring modern ML to constrained IoT systems by leveraging split computing/split inference and dynamic offloading to nearby edge or cloud resources."
+  },
+  {
+    "objectID": "index.html#address",
+    "href": "index.html#address",
+    "title": "Nadjib Achir",
+    "section": "Address",
+    "text": "Address\nInria Saclay\nBatiment Turing,  1 Rue Honoré d’Estienne d’Orves,\n91120 Palaiseau, France\nAfficher une carte plus grande"
   },
   {
     "objectID": "publications/index.html",
@@ -238,32 +280,18 @@
     "text": "2000\n\nJournal articles\n\nJournal Active Networking System Evaluation: a Pratical Experience. N. Achir, M. Fonseca, Y. Ghamri-Doudane, N. Agoulmine, A. Mehaoua. Networking and Information Systems Journal, 2000.\nJournal Active bandwidth sharing for multi-layered video in multi-source environments. N. Achir, M. Dias de Amorim, O. C. Muniz Bandeira Duarte, G. Pujolle. Network Information System Journal, 2000."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Nadjib Achir",
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
     "section": "",
-    "text": "Date\n\n\nTitle\n\n\n\n\n\n\nJul 21, 2026\n\n\nPaper accepted at ESORICS 2026\n\n\n\n\nJul 21, 2026\n\n\nPaper accepted at LCN 2026\n\n\n\n\nFeb 26, 2026\n\n\nPostDoc Position @NOKIA Bell Labs, @TRiBE/NEO-INRIA\n\n\n\n\nNo matching items"
+    "text": "NAI – Networks Architecture & Infrastructure and Networks, Cloud, & Sensing Convergence\n\n\n\n2023-07-01 -- 2029-06-30\n\n\n\nThe NAI project designs agile, resource-efficient architectures that merge network, cloud, and sensing capabilities for 5G and 6G. It enables a seamless continuum from edge devices to data centers using advanced orchestration, network slicing, and non-terrestrial integration. This framework supports diverse high-performance applications like Industry 4.0, smart mobility, and digital twins.\n\n\n\n\n\n\n\n\n\n\n\n\nFITNESS – From IoT breakthroughs to Network Enhanced ServiceS\n\n\n\n2023-07-01 -- 2029-06-30\n\n\n\nThe FITNESS project develops innovative IoT solutions by optimizing elementary building blocks for massive connectivity, Industry 4.0, and connected transport. It focuses on critical technical constraints such as ultra-low power consumption, high security, and low latency for mission-critical vehicular applications. By ensuring the coexistence of 5G and post-5G protocols, it enables a robust and scalable ecosystem for future digital services.\n\n\n\n\n\n\n\n\n\n\n\n\nMob Sci-Dat Factory\n\n\nThe Mob Sci-Dat Factory builds a shared digital infrastructure to process and analyze heterogeneous mobility data for people and goods. It provides a secure cloud platform with open-source tools to support sustainable decision-making and data sovereignty in French research. This factory aims to unify scientific communities to accelerate the transition toward greener, multimodal transport systems.\n\n\n\n\n\n\n\n\n\n\n\n\nMITIK – Mobility and contact traces from non-intrusive passive measurements\n\n\nThe MITIK project utilizes passive wireless sensors to capture spatiotemporal activity and contact traces from mobile devices without intruding on user privacy. It develops advanced methods for context-aware deployment, data anonymization, and the reconstruction of individual trajectories to model human mobility. This research enables a better understanding of social interactions and spatial usage through scientifically rigorous data collection.\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "index.html#news",
-    "href": "index.html#news",
-    "title": "Nadjib Achir",
+    "objectID": "news/index.html",
+    "href": "news/index.html",
+    "title": "News",
     "section": "",
-    "text": "Date\n\n\nTitle\n\n\n\n\n\n\nJul 21, 2026\n\n\nPaper accepted at ESORICS 2026\n\n\n\n\nJul 21, 2026\n\n\nPaper accepted at LCN 2026\n\n\n\n\nFeb 26, 2026\n\n\nPostDoc Position @NOKIA Bell Labs, @TRiBE/NEO-INRIA\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "index.html#bio",
-    "href": "index.html#bio",
-    "title": "Nadjib Achir",
-    "section": "Bio",
-    "text": "Bio\nI am a researcher (HDR) at Inria, and a member of the TRiBE team at Inria Saclay.\nI was an Associate Professor (HDR) at Université Sorbonne Paris Nord from 2004 to 2024, where I was fully dedicated to the Engineering School and contributed to training in telecommunications and networks, including responsibilities within the SupGalilée engineering school. Since September 2024, I have joined Inria as a full-time researcher.\nMy recent research work focuses on two complementary directions: (i) collecting and analyzing mobility data, especially through measurements enabled by wireless networks (ii) resource allocation and computation offloading at the edge, to support ultra-responsive applications with strong latency and compute constraints. (iii) Edge AI, where I study how to bring modern ML to constrained IoT systems by leveraging split computing/split inference and dynamic offloading to nearby edge or cloud resources."
-  },
-  {
-    "objectID": "index.html#address",
-    "href": "index.html#address",
-    "title": "Nadjib Achir",
-    "section": "Address",
-    "text": "Address\nInria Saclay\nBatiment Turing,  1 Rue Honoré d’Estienne d’Orves,\n91120 Palaiseau, France\nAfficher une carte plus grande"
+    "text": "Paper accepted at ESORICS 2026\n\n\n\nHow Behavioral Exposure Reveals Privacy Risks Beyond Location Uniqueness\n\n\n\n\n\n\nJul 21, 2026\n\n\nLucas G. S. Félix and Anne Josiane Kouam and Aline C. Viana and Nadjib Achir and Jussara M. Almeida\n\n\n\n\n\n\n\n\n\n\n\n\nPaper accepted at LCN 2026\n\n\n\nLIQOS-ViT: Learned Importance guided Quantization with Outlier awareness for Split inference ViTs\n\n\n\n\n\n\nJul 21, 2026\n\n\nAmira Dhaouadi and Cédric Adjih and Nadjib Achir\n\n\n\n\n\n\n\n\n\n\n\n\nPostDoc Position @NOKIA Bell Labs, @TRiBE/NEO-INRIA\n\n\n\nModel placement in inference delivery networks\n\n\n\n\n\n\nFeb 26, 2026\n\n\nNadjib Achir\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "news/lcn2026/index.html",
@@ -278,47 +306,5 @@
     "title": "Paper accepted at LCN 2026",
     "section": "",
     "text": "Our paper “LIQOS-ViT: Learned Importance guided Quantization with Outlier awareness for Split inference ViTs” has been accepted at LCN 2026, the 51st IEEE Conference on Local Computer Networks, to be held in Coimbra, Portugal, October 7-9, 2026.\nVision Transformers (ViTs) are powerful but too heavy to run fully on resource-constrained edge and IoT devices. Split computing addresses this by dividing inference between the edge device and a remote server, but transmitting intermediate activations across the split point can introduce substantial communication overhead. In this work, we propose an adaptive mixed-precision quantization framework that estimates the importance of individual activation values, groups and normalizes them to limit the impact of outliers, and allocates bit-widths accordingly under a global compression budget. The resulting approach reduces transmission cost while preserving model accuracy, making split ViT inference more practical in edge-server environments.\nThe paper is available here."
-  },
-  {
-    "objectID": "news/lcn2026/index.html#collaboration",
-    "href": "news/lcn2026/index.html#collaboration",
-    "title": "Paper accepted at LCN 2026",
-    "section": "Collaboration",
-    "text": "Collaboration\nThis is joint work with Amira Dhaouadi and Cédric Adjih (Inria, France)."
-  },
-  {
-    "objectID": "news/lcn2026/index.html#context",
-    "href": "news/lcn2026/index.html#context",
-    "title": "Paper accepted at LCN 2026",
-    "section": "Context",
-    "text": "Context\nThis work was carried out at Inria."
-  },
-  {
-    "objectID": "news/Esorics2026/index.html",
-    "href": "news/Esorics2026/index.html",
-    "title": "Paper accepted at ESORICS 2026",
-    "section": "",
-    "text": "Our paper “How Behavioral Exposure Reveals Privacy Risks Beyond Location Uniqueness” has been accepted at ESORICS 2026, the 31st European Symposium on Research in Computer Security, to be held in Rome, Italy, September 14-18, 2026.\nIndividual-level mobility data enables valuable applications but raises significant privacy risks due to the distinctive nature of human mobility and susceptibility to identification. Existing work on quantifying user exposure focuses on location-based and spatio-temporal distinctiveness, emphasizing visited places and trajectory uniqueness. In this paper, we propose a complementary perspective based on persistent mobility behaviors, such as routines and mobility preferences, which can make users distinctive beyond raw locations. We introduce HEXPOSE (Hyperbox-based Exposure in a Mobility Behavioral Space), a framework that represents users in a multidimensional behavioral space and defines individualized indistinguishability regions to quantify exposure. Through empirical analysis of two large-scale real-world cellular datasets, we show that behavioral exposure reveals vulnerable users and patterns that are not captured by state-of-the-art location-based approaches.\nThe paper is available here."
-  },
-  {
-    "objectID": "news/Esorics2026/index.html#description",
-    "href": "news/Esorics2026/index.html#description",
-    "title": "Paper accepted at ESORICS 2026",
-    "section": "",
-    "text": "Our paper “How Behavioral Exposure Reveals Privacy Risks Beyond Location Uniqueness” has been accepted at ESORICS 2026, the 31st European Symposium on Research in Computer Security, to be held in Rome, Italy, September 14-18, 2026.\nIndividual-level mobility data enables valuable applications but raises significant privacy risks due to the distinctive nature of human mobility and susceptibility to identification. Existing work on quantifying user exposure focuses on location-based and spatio-temporal distinctiveness, emphasizing visited places and trajectory uniqueness. In this paper, we propose a complementary perspective based on persistent mobility behaviors, such as routines and mobility preferences, which can make users distinctive beyond raw locations. We introduce HEXPOSE (Hyperbox-based Exposure in a Mobility Behavioral Space), a framework that represents users in a multidimensional behavioral space and defines individualized indistinguishability regions to quantify exposure. Through empirical analysis of two large-scale real-world cellular datasets, we show that behavioral exposure reveals vulnerable users and patterns that are not captured by state-of-the-art location-based approaches.\nThe paper is available here."
-  },
-  {
-    "objectID": "news/Esorics2026/index.html#collaboration",
-    "href": "news/Esorics2026/index.html#collaboration",
-    "title": "Paper accepted at ESORICS 2026",
-    "section": "Collaboration",
-    "text": "Collaboration\nThis is joint work with Lucas G. S. Félix, Anne Josiane Kouam, Aline C. Viana, and Jussara M. Almeida, in collaboration with the TRiBE team (Inria) and the Universidade Federal de Minas Gerais (UFMG), Brazil."
-  },
-  {
-    "objectID": "news/Esorics2026/index.html#context",
-    "href": "news/Esorics2026/index.html#context",
-    "title": "Paper accepted at ESORICS 2026",
-    "section": "Context",
-    "text": "Context\nThis work was carried out at Inria."
   }
 ]
