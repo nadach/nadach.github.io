@@ -1,21 +1,23 @@
 [
   {
+    "listing": "/projects/index.html",
+    "items": []
+  },
+  {
     "listing": "/index.html",
     "items": [
+      "/news/MSWIM2026/index.html",
       "/news/Esorics2026/index.html",
       "/news/lcn2026/index.html",
       "/news/posdoc-nokia-2026/index.html"
     ]
   },
   {
-    "listing": "/projects/index.html",
-    "items": []
-  },
-  {
     "listing": "/news/index.html",
     "items": [
       "/news/Esorics2026/index.html",
       "/news/lcn2026/index.html",
+      "/news/MSWIM2026/index.html",
       "/news/posdoc-nokia-2026/index.html"
     ]
   }

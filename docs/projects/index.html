@@ -86,9 +86,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-description','listing-categories','listing-image',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-title","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-title","listing-description","listing-categories","listing-image"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -211,7 +211,64 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="MjAyMy0wNy0wMSUyMC0tJTIwMjAyOS0wNi0zMA==">
+<div class="g-col-1" data-index="0" data-categories="MjAyNiUyMC0tJTIwMjAyOA==">
+<a href="" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+La Poste – BLE-based parcel localization and trajectory inference in sorting centers
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('MjAyNiUyMC0tJTIwMjAyOA=='); return false;">2026 -- 2028</div>
+
+</div>
+<div class="card-text listing-description">
+<p>Research collaboration with La Poste and the Inria Foundation. The objective is to transfer the MITIK methods (privacy-preserving passive sensing, bounded trajectory inference) to Bluetooth Low Energy signals in the operational industrial environment of La Poste, through an indoor BLE tag localization and tracking platform. Role: scientific lead (Inria side) and co-supervision of the research engineer.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="MjAyNg==">
+<a href="" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+BUBBLE-BLUE – Smartphone-based private multi-hop Bluetooth networks
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('MjAyNg=='); return false;">2026</div>
+
+</div>
+<div class="card-text listing-description">
+<p>Industrial research collaboration with Qualcomm. The objective is to implement and evaluate BUBBLE-BLUE, secure and anonymous Bluetooth Low Energy communication bubbles that operate without any cellular or data network (end-to-end encryption, anonymous neighbor discovery, multi-hop forwarding), on Qualcomm-based embedded platforms. Role: scientific lead (Inria side) and supervision of the research engineer.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="MjAyNCUyMC0tJTIwMjAyNg==">
+<a href="" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+LearnNet – Learning Networks (Inria–Nokia Bell Labs Challenge)
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('MjAyNCUyMC0tJTIwMjAyNg=='); return false;">2024 -- 2026</div>
+
+</div>
+<div class="card-text listing-description">
+<p>The learning networks framework is a new paradigm at the crossroads of networking and machine learning. The objective is twofold: to revolutionize network protocol design from the perspective of machine learning applications, and to use machine learning to improve network management itself. Role: co-supervision of a postdoc with the Inria NEO team and Nokia Bell Labs.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="3" data-categories="MjAyMy0wNy0wMSUyMC0tJTIwMjAyOS0wNi0zMA==">
 <a href="https://pepr-futurenetworks.fr/projet/nai/" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -227,12 +284,12 @@ NAI – Networks Architecture &amp; Infrastructure and Networks, Cloud, &amp; Se
 
 </div>
 <div class="card-text listing-description">
-<p>The NAI project designs agile, resource-efficient architectures that merge network, cloud, and sensing capabilities for 5G and 6G. It enables a seamless continuum from edge devices to data centers using advanced orchestration, network slicing, and non-terrestrial integration. This framework supports diverse high-performance applications like Industry 4.0, smart mobility, and digital twins.</p>
+<p>The NAI project designs agile, resource-efficient architectures that merge network, cloud, and sensing capabilities for 5G and 6G. It enables a seamless continuum from edge devices to data centers using advanced orchestration, network slicing, and non-terrestrial integration. This framework supports diverse high-performance applications like Industry 4.0, smart mobility, and digital twins. Role: co-direction of a PhD student and co-supervision of two postdoctoral researchers.</p>
 </div>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="MjAyMy0wNy0wMSUyMC0tJTIwMjAyOS0wNi0zMA==">
+<div class="g-col-1" data-index="4" data-categories="MjAyMy0wNy0wMSUyMC0tJTIwMjAyOS0wNi0zMA==">
 <a href="https://pepr-futurenetworks.fr/projet/fitness/" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -248,12 +305,12 @@ FITNESS – From IoT breakthroughs to Network Enhanced ServiceS
 
 </div>
 <div class="card-text listing-description">
-<p>The FITNESS project develops innovative IoT solutions by optimizing elementary building blocks for massive connectivity, Industry 4.0, and connected transport. It focuses on critical technical constraints such as ultra-low power consumption, high security, and low latency for mission-critical vehicular applications. By ensuring the coexistence of 5G and post-5G protocols, it enables a robust and scalable ecosystem for future digital services.</p>
+<p>The FITNESS project develops innovative IoT solutions by optimizing elementary building blocks for massive connectivity, Industry 4.0, and connected transport. It focuses on critical technical constraints such as ultra-low power consumption, high security, and low latency for mission-critical vehicular applications. By ensuring the coexistence of 5G and post-5G protocols, it enables a robust and scalable ecosystem for future digital services. Role: co-lead of the project; coordination of…</p>
 </div>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2">
+<div class="g-col-1" data-index="5" data-categories="MjAyMyUyMC0tJTIwMjAyNw==">
 <a href="https://pepr-mobidec.fr/mob-sci-dat-factory-pc3" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -263,13 +320,56 @@ FITNESS – From IoT breakthroughs to Network Enhanced ServiceS
 <h5 class="no-anchor card-title listing-title">
 Mob Sci-Dat Factory
 </h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('MjAyMyUyMC0tJTIwMjAyNw=='); return false;">2023 -- 2027</div>
+
+</div>
 <div class="card-text listing-description">
-<p>The Mob Sci-Dat Factory builds a shared digital infrastructure to process and analyze heterogeneous mobility data for people and goods. It provides a secure cloud platform with open-source tools to support sustainable decision-making and data sovereignty in French research. This factory aims to unify scientific communities to accelerate the transition toward greener, multimodal transport systems.</p>
+<p>The Mob Sci-Dat Factory builds a shared digital infrastructure to process and analyze heterogeneous mobility data for people and goods. It provides a secure cloud platform with open-source tools to support sustainable decision-making and data sovereignty in French research. This factory aims to unify scientific communities to accelerate the transition toward greener, multimodal transport systems. Role: co-supervision of a postdoc and two research engineers, and collaboration on a PhD thesis.</p>
 </div>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="3">
+<div class="g-col-1" data-index="6" data-categories="MjAyMSUyMC0tJTIwMjAyNA==">
+<a href="" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+VehiCloud – How can Vehicles increase Cloud intelligence? (DigiCosme)
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('MjAyMSUyMC0tJTIwMjAyNA=='); return false;">2021 -- 2024</div>
+
+</div>
+<div class="card-text listing-description">
+<p>This PhD project studies what the vehicular cloud is and under which conditions it can help the edge and the cloud in their computing tasks. Partners: SAMOVAR – IMT and LISN – Université Paris-Saclay. Role: PhD co-supervisor.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="7" data-categories="MjAyMiUyMC0tJTIwMjAyNA==">
+<a href="" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+LINT – Leveraging federated mobility learning for tactile Internet (STIC-AmSud)
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('MjAyMiUyMC0tJTIwMjAyNA=='); return false;">2022 -- 2024</div>
+
+</div>
+<div class="card-text listing-description">
+<p>The LINT project proposes user trajectory prediction solutions based on federated learning, and uses this knowledge to design MEC resource allocation strategies while preserving user privacy. Partners in France, Brazil, Chile and Argentina. Role: project coordinator.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="8" data-categories="MjAyMCUyMC0tJTIwMjAyNA==">
 <a href="https://project.inria.fr/mitik/" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -279,8 +379,32 @@ Mob Sci-Dat Factory
 <h5 class="no-anchor card-title listing-title">
 MITIK – Mobility and contact traces from non-intrusive passive measurements
 </h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('MjAyMCUyMC0tJTIwMjAyNA=='); return false;">2020 -- 2024</div>
+
+</div>
 <div class="card-text listing-description">
-<p>The MITIK project utilizes passive wireless sensors to capture spatiotemporal activity and contact traces from mobile devices without intruding on user privacy. It develops advanced methods for context-aware deployment, data anonymization, and the reconstruction of individual trajectories to model human mobility. This research enables a better understanding of social interactions and spatial usage through scientifically rigorous data collection.</p>
+<p>The MITIK project utilizes passive wireless sensors to capture spatiotemporal activity and contact traces from mobile devices without intruding on user privacy. It develops advanced methods for context-aware deployment, data anonymization, and the reconstruction of individual trajectories to model human mobility. This research enables a better understanding of social interactions and spatial usage through scientifically rigorous data collection. Role: co-direction of a PhD student, a research…</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="9" data-categories="MjAyMCUyMC0tJTIwMjAyMg==">
+<a href="" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+How mobile can a Mobile Edge Computing be? (Inria ADT)
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('MjAyMCUyMC0tJTIwMjAyMg=='); return false;">2020 -- 2022</div>
+
+</div>
+<div class="card-text listing-description">
+<p>Inria Development and Transfer Action. The objective was to set up an experimental platform to evaluate the impact of mobility on applications that use the Mobile Edge Computing concept. Role: project leader.</p>
 </div>
 </div>
 </div></a>
