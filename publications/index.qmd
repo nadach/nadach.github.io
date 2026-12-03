@@ -17,24 +17,46 @@ format:
 
 ## 2026
 
+### Journal articles
+1. [Journal]{.pubtype .journal} **Tracing the Unseen: A Deep Dive into Mobility Behavior Exposure**. L. G. S. Félix, A. J. Kouam, A. Carneiro Viana, N. Achir, J. M. Almeida. *EPJ Data Science*, 2026. [pdf](https://hal.science/hal-05701037v1/file/_EPJ_DataScience__Tracing_the_Unseen__A_Deep_Dive_into_Mobility_Behavior_Exposure___Rebuttal___2nd_version%20%283%29.pdf)
+
 ### Conference & workshop papers
+1. [Conference]{.pubtype .conf} **The Invisible Census: Decoding the Digital Population via Wi-Fi Discovery Protocols**. N. Bogahawatta, K. Thilakarathna, S. Seneviratne, A. Carneiro Viana, N. Achir. *CORES 2026 -11th Francophone Meeting on Design Protocols, Performance Evaluation and Experimentation Communication Networks*, 2026. [pdf](https://hal.science/hal-05602361v1/file/AlgoTel_final.pdf)
+1. [Conference]{.pubtype .conf} **Randomisation des adresses MAC en BLE: Comportements d'annonce modernes et défis de comptage de dispositifs**. A. Bouroudi, N. Achir, A. Carneiro Viana, N. Mitton. *CORES 2026 - 11es Rencontres Francophones sur la Conception de Protocoles, l'Évaluation de Performances et l'Expérimentation des Réseaux de Communication*, 2026. [pdf](https://hal.science/hal-05598676v1/file/Randomisation%20des%20adresses%20MAC%20en%20BLE%3A%20Comportements%20d%27annonce%20modernes%20et%20d%C3%A9fis%20de%20comptage%20de%20dispositifs.pdf)
 1. [Conference]{.pubtype .conf} **LIQOS-ViT: Learned Importance guided Quantization with Outlier awareness for Split inference ViTs**. A. Dhaouadi, C. Adjih, N. Achir. *51st IEEE Conference on Local Computer Networks, LCN 2026, Coimbra, Portugal, October 7-9, 2026*, 2026. [pdf](../files/papers/LCN2026.pdf)
-1. [Conference]{.pubtype .conf} **How Behavioral Exposure Reveals Privacy Risks Beyond Location Uniqueness**. L. G. S. F\'elix, A. J. Kouam, A. C. Viana, N. Achir, J. M. Almeida. *31st European Symposium on Research in Computer Security, ESORICS 2026, Rome, Italy, September 14-18, 2026*, 2026. [pdf](https://hal.science/hal-05673357/document)
+1. [Conference]{.pubtype .conf} **Inférence distribuée et Vision Transformers: comment dompter les valeurs extrêmes**. A. Dhaouadi, C. Adjih, N. Achir. *ALGOTEL 2026 - 28es Rencontres Francophones sur les AspectsAlgorithmiques des Télécommunications*, 2026. [pdf](https://hal.science/hal-05603041v1/file/algotel-final.pdf)
+1. [Conference]{.pubtype .conf} **Incertitude à la périphérie du réseau : réseaux de neurones bayésiens pour la prédiction des ressources computationnelles des véhicules**. W. Lobato, N. Achir, A. Carneiro Viana. *CORES 2026 - 11es Rencontres Francophones sur la Conception de Protocoles, l'Évaluation de Performances et l'Expérimentation des Réseaux de Communication*, 2026. [pdf](https://hal.science/hal-05601158v1/file/AlgoTel_2026%20%281%29.pdf)
+1. [Conference]{.pubtype .conf} **How Behavioral Exposure Reveals Privacy Risks Beyond Location Uniqueness**. L. G. S. Félix, A. J. Kouam, A. Carneiro Viana, N. Achir, J. M. Almeida. *31st European Symposium on Research in Computer Security, ESORICS 2026, Rome, Italy, September 14-18, 2026*, 2026. [pdf](https://hal.science/hal-05673357/document)
+1. [Conference]{.pubtype .conf} **Edge on Wheels: Forecasting Bus Fleet Compute with Calibrated Uncertainty**. W. Lobato, N. Achir, A. Carneiro Viana. *NetMob 2026*, 2026. [pdf](https://hal.science/hal-05758670v1/file/NetMob2026_v2.pdf)
+1. [Conference]{.pubtype .conf} **Client-side Wi-Fi Roaming via Radio Environment Maps: Channel Charting vs. Fingerprinting**. W. Ouedraogo, A. Araldo, L. J. Bréhon-Grataloup, N. Achir, A. Lavignotte. *MSWiM 2026 - 28th International ACM Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems (poster)*, 2026.
+1. [Conference]{.pubtype .conf} **CAIROS: Controle Adaptativo do Aprendizado Federado em Redes Sem Fio**. L. A. C. D. Souza, N. Achir, M. E. M. Campista, L. H. M. K. Costa. *Anais do Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos*, 2026. [doi](https://doi.org/10.5753/sbrc.2026.19690) [pdf](https://hal.science/hal-05758544v1/file/cairos.pdf)
+1. [Conference]{.pubtype .conf} **Beyond Car Sharing: Uncertainty-Aware Pooling of Vehicular Compute at the Network Edge**. W. Lobato, N. Achir, A. Carneiro Viana. *MSWiM 2026 - 28th International ACM Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems*, 2026. [pdf](https://hal.science/hal-05700980v1/file/HAL_Well2026.pdf)
+1. [Conference]{.pubtype .conf} **Além de um Único Retrato: Análise Temporal da Exposição de Usuários em Dados de Mobilidade**. L. G. S. Félix, V. da Fonseca Vieira, A. J. Kouam, A. G. Evsukoff, N. Achir, A. C. Viana, J. M. Almeida. *SBRC 2026 - 44a edição do Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos*, 2026. [pdf](https://hal.science/hal-05629745v1/file/SBRC_2026___Camera_Ready%20%281%29.pdf)
+
+### Technical reports
+1. [Report]{.pubtype .report} **Toward Human-Perceptive 6G: Privacy-Preserving Network Intelligence from Human Dynamics**. J. C. Guevara, A. J. Kouam, N. Achir, A. Carneiro Viana. *HAL preprint*, 2026. [pdf](https://inria.hal.science/hal-05742398v1/file/Toward%20Human-Perceptive%206G%20Privacy-Preserving%20Network%20Intelligence%20from%20Human%20Dynamics.pdf)
 
 ## 2025
 
 ### Journal articles
-1. [Journal]{.pubtype .journal} **Vehicular Cloud Computing: A cost-effective alternative to Edge Computing in 5G networks**. R. Patan\`e, N. Achir, A. Araldo, L. Boukhatem. *Comput. Networks*, 2025. [doi](https://doi.org/10.1016/J.COMNET.2025.111365)
+1. [Journal]{.pubtype .journal} **Vehicular Cloud Computing: A cost-effective alternative to Edge Computing in 5G networks**. R. Patanè, N. Achir, A. Araldo, L. Boukhatem. *Comput. Networks*, 2025. [doi](https://doi.org/10.1016/J.COMNET.2025.111365)
 
 ### Conference & workshop papers
-1. [Conference]{.pubtype .conf} **The Silent Signature: Behavior-Based User Exposure in Mobility Data**. L. G. S. F\'elix, A. J. Kouam, A. C. Viana, N. Achir, J. M. Almeida. *26th IEEE International Conference on Mobile Data Management, MDM 2025, Irvine, CA, USA, June 2-5, 2025*, 2025. [doi](https://doi.org/10.1109/MDM65600.2025.00044)
+1. [Conference]{.pubtype .conf} **TOFL: Time Optimized Federated Learning**. L. A. Castro de Souza, M. Sammarco, N. Achir, L. H. Maciel Kosmalski Costa, M. E. M. Campista. *SBSeg 2025 - Simpósio Brasileiro de Cibersegurança*, 2025. [pdf](https://hal.science/hal-05470636v1/file/SSA25.pdf)
+1. [Conference]{.pubtype .conf} **The Silent Signature: Behavior-Based User Exposure in Mobility Data**. L. G. S. Félix, A. J. Kouam, A. C. Viana, N. Achir, J. M. Almeida. *26th IEEE International Conference on Mobile Data Management, MDM 2025, Irvine, CA, USA, June 2-5, 2025*, 2025. [doi](https://doi.org/10.1109/MDM65600.2025.00044)
 1. [Conference]{.pubtype .conf} **MITIK Toolkit: A Privacy-Compliant Passive Collection of WiFi Probe Request Datasets**. F. M. Ortiz, G. Farhi-Rivasseau, N. Achir, A. C. Viana. *Proceedings of the ACM SIGCOMM 2025 Posters and Demos, ACM SIGCOMM Posters and Demos 2025, Coimbra, Portugal, September 8-11, 2025*, 2025. [doi](https://doi.org/10.1145/3744969.3748453)
+1. [Conference]{.pubtype .conf} **Investigating different perspectives on exposure in mobility datasets**. L. Félix, A. J. Kouam, A. Carneiro Viana, N. Achir, J. M. Almeida. *IEEE MDM 2025 PhD Forum*, 2025. [pdf](https://inria.hal.science/hal-05288503v1/file/_IEEE_MDM____Doctoral_Forum___Camera_Ready__1_%20%281%29.pdf)
+1. [Conference]{.pubtype .conf} **Estimando a Vulnerabilidade à Exposição de Usuários em Dados de Mobilidade**. L. G. S. Félix, N. Achir, A. J. Kouam, A. Carneiro Viana, J. M. Almeida. *SBRC 2025 - 43° Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos*, 2025. [doi](https://doi.org/10.5753/sbrc.2025.5883) [pdf](https://hal.science/hal-05057818v1/file/_CAMERA_READY__SBRC_25___Hipercubo%20%283%29.pdf)
 1. [Conference]{.pubtype .conf} **Enhancing Split ViT Inference Through Sparsity-Driven Compression**. A. Dhaouadi, N. Achir, C. Adjih. *101st IEEE Vehicular Technology Conference, VTC Spring 2025, Oslo, Norway, June 17-20, 2025*, 2025. [doi](https://doi.org/10.1109/VTC2025-SPRING65109.2025.11174366)
+1. [Conference]{.pubtype .conf} **DIGA: Definição e Implementação de Modelos com Aprendizado Generativo para Aplicações Inteligentes**. L. A. Castro de Souza, G. Araújo Thomaz, F. Dias de Mello Silva, M. S. Gilbert, M. Sammarco, N. Achir, M. E. M. Campista, L. H. Maciel Kosmalski Costa. *Workshop de Gerência e Operação de Redes e Serviços (WGRS), SBRC 2025*, 2025. [pdf](https://hal.science/hal-05002807v2/file/SBRC25_Caracteriza%C3%A7%C3%A3o_de_Tarefas_de_Aprendizado_de_M%C3%A1quina_para_Defini%C3%A7%C3%A3o_de_Modelos_em_Aplica%C3%A7%C3%B5es_Inteligentes_compressed.pdf)
+1. [Conference]{.pubtype .conf} **Characterizing User Exposure in Mobility Data: Insights from Varying User Behavioral Profiles**. L. Félix, A. J. Kouam, A. Carneiro Viana, N. Achir, J. M. Almeida. *NetMob 2025 - 9th edition of NetMob*, 2025. [pdf](https://inria.hal.science/hal-05288506v1/file/NETMOB_2025___Assessing_mobility_profiles_in_light_of_exposure%20%282%29.pdf)
 
 ### Technical reports
-1. [Report]{.pubtype .report} **Vehicular Cloud Computing: A cost-effective alternative to Edge Computing in 5G networks**. R. Patan\`e, N. Achir, A. Araldo, L. Boukhatem. *CoRR*, 2025. [pdf](https://arxiv.org/pdf/2507.15670.pdf)
-1. [Report]{.pubtype .report} **Can vehicular cloud replace edge computing?**. R. Patan\`e, N. Achir, A. Araldo, L. Boukhatem. *CoRR*, 2025. [pdf](https://arxiv.org/pdf/2501.04702.pdf)
+1. [Report]{.pubtype .report} **Vehicular Cloud Computing: A cost-effective alternative to Edge Computing in 5G networks**. R. Patanè, N. Achir, A. Araldo, L. Boukhatem. *CoRR*, 2025. [pdf](https://arxiv.org/pdf/2507.15670.pdf)
+1. [Report]{.pubtype .report} **Overcoming the Technical Hurdles of IoT Adoption: the FITNESS Project Vision and Insights**. N. Cassiau, N. Achir, C. Adjih, G. Andrieux, W. Bechkit, S. Ben Hadj Said, O. Boissier, A. Bouferroum, R. Combes, F. Courrèges, H. Dakdouk, A. Dhaouadi, J. Diouris, S. E. Elayoubi, J. Härri, M. Kassi, X. Lagrange, Y. Liu, V. Loscri, V. Mannoni, S. Maudet, N. Mitton, A. Mokdad, E. Moulay, A. Nadar, R. Nahon, R. Négrier, V. T. Nguyen, A. Pelov, C. Perrine, M. Pierre, S. Pillement, A. Pottier, C. Poulliat, Y. Pousset, M. Rady, N. Sboui, P. Sondi, L. Toutain. *Zenodo*, 2025. [pdf](https://hal.science/hal-05257163v1/file/NF_FITNESS_White_Paper_2.pdf)
+1. [Report]{.pubtype .report} **Can vehicular cloud replace edge computing?**. R. Patanè, N. Achir, A. Araldo, L. Boukhatem. *CoRR*, 2025. [pdf](https://arxiv.org/pdf/2501.04702.pdf)
 1. [Report]{.pubtype .report} **BUBBLE-BLUE a multihop private network based on Bluetooth**. N. Achir, P. Jacquet. *CoRR*, 2025. [pdf](https://arxiv.org/pdf/2509.00967.pdf)
+1. [Report]{.pubtype .report} **A Management Framework for Vehicular Cloud toward Economic and Environmental Efficiency**. R. Patanè, A. Araldo, N. Achir, L. Boukhatem. *arXiv*, 2025. [pdf](https://arxiv.org/pdf/2509.24946.pdf)
 
 ## 2024
 
@@ -42,8 +64,15 @@ format:
 1. [Journal]{.pubtype .journal} **Bleach: From WiFi probe-request signatures to MAC association**. A. K. Mishra, A. C. Viana, N. Achir. *Ad Hoc Networks*, 2024. [doi](https://doi.org/10.1016/J.ADHOC.2024.103623)
 
 ### Conference & workshop papers
-1. [Conference]{.pubtype .conf} **Can vehicular cloud replace edge computing?**. R. Patan\`e, N. Achir, A. Araldo, L. Boukhatem. *WCNC 2024 - IEEE Wireless Communications and Networking Conference*, 2024. [pdf](https://hal.science/hal-04393593/file/wcnc_2024_Vehicloud-2.pdf)
+1. [Conference]{.pubtype .conf} **Pythia: Uma Plataforma de Emulação de Mobilidade em Névoas Computacionais**. V. Alcântara, P. Cruz, N. Achir, A. Carneiro Viana, L. H. M. K. Costa. *SBRC 2024 - Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos*, 2024.
+1. [Conference]{.pubtype .conf} **Collecte de traces WiFi publiques: de la protection de la vie privée à l'analyse de trajectoires**. F. Molano Ortiz, A. K. Mishra, F. D. de M. Silva, N. Achir, A. Carneiro Viana, A. Fladenmuller, L. H. M. K. Costa. *CoRes 2024: 9èmes Rencontres Francophones sur la Conception de Protocoles, l'Évaluation de Performance et l'Expérimentation des Réseaux de Communication*, 2024. [pdf](https://hal.science/hal-04568193v1/file/Mitik_project_CORES2024-CR.pdf)
+1. [Conference]{.pubtype .conf} **Can vehicular cloud replace edge computing?**. R. Patanè, N. Achir, A. Araldo, L. Boukhatem. *WCNC 2024 - IEEE Wireless Communications and Networking Conference*, 2024. [pdf](https://hal.science/hal-04393593/file/wcnc_2024_Vehicloud-2.pdf)
+1. [Conference]{.pubtype .conf} **AutoMHS-GPT: Automação de Seleção de Modelos e Hiperparâmetros por meio de Modelo Generativo para Detecção de Anomalias em Redes Veiculares**. L. A. Castro de Souza, M. Sammarco, N. Achir, M. E. M. Campista, L. H. Maciel Kosmalski Costa. *SBRC 2024 - 42° Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos*, 2024. [pdf](https://hal.science/hal-04739233v2/file/SBRC_2024_Veicular.pdf)
 1. [Conference]{.pubtype .conf} **AutoMHS-GPT: Automated Model and Hyperparameter Selection with Generative Pre-Trained Model**. L. A. C. de Souza, M. Sammarco, N. Achir, M. E. M. Campista, L. H. M. K. Costa. *13th IEEE International Conference on Cloud Networking, CloudNet 2024, Rio de Janeiro, Brazil, November 27-29, 2024*, 2024. [doi](https://doi.org/10.1109/CLOUDNET62863.2024.10815898)
+1. [Conference]{.pubtype .conf} **Assessing Shadows in Mobility: Beyond Spatiotemporal Patterns**. L. Félix, A. J. Kouam, A. Carneiro Viana, N. Achir, J. Almeida. *NetMob 2024*, 2024. [pdf](https://hal.science/hal-04680709v1/file/NetMob___Privacy_in_Mobility___2024%20%282%29.pdf)
+
+### Technical reports
+1. [Report]{.pubtype .report} **Technical report: Impact of User Privacy and Mobility on Edge Offloading**. J. P. Esper, N. Achir, K. V. Cardoso, J. Almeida. *arXiv*, 2024. [pdf](https://hal.science/hal-04393564v1/file/PIMRC_2023_HAL.pdf)
 
 ## 2023
 
@@ -58,6 +87,7 @@ format:
 
 ### Technical reports
 1. [Report]{.pubtype .report} **Impact of User Privacy and Mobility on Edge Offloading**. J. P. Esper, N. Achir, K. V. Cardoso, J. M. Almeida. *CoRR*, 2023. [pdf](https://arxiv.org/pdf/2306.15740.pdf)
+1. [Report]{.pubtype .report} **Allies: Inferring Users' Bounded Trajectories from Wifi Passive Sniffing**. A. K. Mishra, A. Carneiro Viana, N. Achir. *SSRN*, 2023. [pdf](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4371098)
 
 ## 2022
 
@@ -70,10 +100,11 @@ format:
 ## 2021
 
 ### Conference & workshop papers
+1. [Conference]{.pubtype .conf} **SimBle: Comment générer des traces réelles Bluetooth conformes aux recommandations de préservation de la vie privée ?**. A. K. Mishra, A. Carneiro Viana, N. Achir. *ALGOTEL 2021 - 23èmes Rencontres Francophones sur les Aspects Algorithmiques des Télécommunications*, 2021. [pdf](https://hal.science/hal-03217312v2/file/SimBle__Comment_g_n_rer_des_traces_r_elles_Bluetooth_conformes_aux_recommandations_de_pr_servation_de_la_vie_priv_e__.pdf)
 1. [Conference]{.pubtype .conf} **Public Wireless Packets Anonymously Hurt You**. A. K. Mishra, A. C. Viana, N. Achir, C. Palamidessi. *46th IEEE Conference on Local Computer Networks, LCN 2021, Edmonton, AB, Canada, October 4-7, 2021*, 2021. [doi](https://doi.org/10.1109/LCN52139.2021.9524956)
 1. [Conference]{.pubtype .conf} **Increasing vehicles perception using cooperative relaying and priority-based beaconing**. S. Faiz, N. Achir, K. Boussetta. *22nd IEEE International Conference on High Performance Switching and Routing, HPSR 2021, Paris, France, June 7-10, 2021*, 2021. [doi](https://doi.org/10.1109/HPSR52026.2021.9481799)
 1. [Conference]{.pubtype .conf} **Dynamic Hierarchical Neural Network Offloading in IoT Edge Networks**. W. Seifeddine, C. Adjih, N. Achir. *10th IFIP International Conference on Performance Evaluation and Modeling in Wireless and Wired Networks, PEMWN 2021, Waterloo, ON, Canada, November 23-25, 2021*, 2021. [doi](https://doi.org/10.23919/PEMWN53042.2021.9664700)
-1. [Conference]{.pubtype .conf} **Associating the Randomized Bluetooth MAC Addresses of a Device**. L. Jouans, A. C. Viana, N. Achir, A. Fladenmuller. *18th IEEE Annual Consumer Communications \& Networking Conference, CCNC 2021, Las Vegas, NV, USA, January 9-12, 2021*, 2021. [doi](https://doi.org/10.1109/CCNC49032.2021.9369628)
+1. [Conference]{.pubtype .conf} **Associating the Randomized Bluetooth MAC Addresses of a Device**. L. Jouans, A. C. Viana, N. Achir, A. Fladenmuller. *18th IEEE Annual Consumer Communications & Networking Conference, CCNC 2021, Las Vegas, NV, USA, January 9-12, 2021*, 2021. [doi](https://doi.org/10.1109/CCNC49032.2021.9369628)
 
 ### Technical reports
 1. [Report]{.pubtype .report} **SimBle: Generating privacy preserving real-worldBLE traces with ground truth**. A. K. Mishra, A. C. Viana, N. Achir. *CoRR*, 2021. [pdf](https://arxiv.org/pdf/2101.11728.pdf)
@@ -96,8 +127,8 @@ format:
 1. [Journal]{.pubtype .journal} **DM2-ECOP: An Efficient Computation Offloading Policy for Multi-user Multi-cloudlet Mobile Edge Computing Environment**. H. Mazouzi, N. Achir, K. Boussetta. *ACM Trans. Internet Techn.*, 2019. [doi](https://doi.org/10.1145/3241666)
 
 ### Conference & workshop papers
-1. [Conference]{.pubtype .conf} **Proactive Network Slices Management Algorithm Based on Fuzzy Logic System and Support Vector Regression Model**. A. Kammoun, N. Tabbane, G. Diaz, N. Achir, A. Dandoush. *Advances on Broad-Band Wireless Computing, Communication and Applications- Proceedings of the 14th International Conference on Broad-Band Wireless Computing, Communication and Applications, BWCCA 2019, Antwerp, Belgium, November 7-9, 2019*, 2019. [doi](https://doi.org/10.1007/978-3-030-33506-9\_34)
-1. [Conference]{.pubtype .conf} **Inter-slice Mobility Management in the Context of SDN/NFV Networks**. A. Kammoun, N. Tabbane, G. Diaz, N. Achir, A. Dandoush. *Distributed Computing for Emerging Smart Networks - First International Workshop, DiCES-N 2019, Hammamet, Tunisia, October 30, 2019, Revised Selected Papers*, 2019. [doi](https://doi.org/10.1007/978-3-030-40131-3\_5)
+1. [Conference]{.pubtype .conf} **Proactive Network Slices Management Algorithm Based on Fuzzy Logic System and Support Vector Regression Model**. A. Kammoun, N. Tabbane, G. Diaz, N. Achir, A. Dandoush. *Advances on Broad-Band Wireless Computing, Communication and Applications- Proceedings of the 14th International Conference on Broad-Band Wireless Computing, Communication and Applications, BWCCA 2019, Antwerp, Belgium, November 7-9, 2019*, 2019. [doi](https://doi.org/10.1007/978-3-030-33506-9_34)
+1. [Conference]{.pubtype .conf} **Inter-slice Mobility Management in the Context of SDN/NFV Networks**. A. Kammoun, N. Tabbane, G. Diaz, N. Achir, A. Dandoush. *Distributed Computing for Emerging Smart Networks - First International Workshop, DiCES-N 2019, Hammamet, Tunisia, October 30, 2019, Revised Selected Papers*, 2019. [doi](https://doi.org/10.1007/978-3-030-40131-3_5)
 1. [Conference]{.pubtype .conf} **Fog computing architecture with heterogeneous Internet of Things technologies**. H. Le, N. Achir, K. Boussetta. *10th International Conference on Networks of the Future, NoF 2019, Rome, Italy, October 1-3, 2019*, 2019. [doi](https://doi.org/10.1109/NOF47743.2019.9014960)
 1. [Conference]{.pubtype .conf} **Elastic Offloading of Multitasking Applications to Mobile Edge Computing**. H. Mazouzi, N. Achir, K. Boussetta. *Proceedings of the 22nd International ACM Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems, MSWiM 2019, Miami Beach, FL, USA, November 25-29, 2019*, 2019. [doi](https://doi.org/10.1145/3345768.3355926)
 1. [Conference]{.pubtype .conf} **Dynamic Handler Framework for Network Slices Management**. A. Kammoun, N. Tabbane, G. Diaz, N. Achir, A. Dandoush. *2019 International Conference on Software, Telecommunications and Computer Networks, SoftCOM 2019, Split, Croatia, September 19-21, 2019*, 2019. [doi](https://doi.org/10.23919/SOFTCOM.2019.8903783)
@@ -105,39 +136,41 @@ format:
 ## 2018
 
 ### Conference & workshop papers
-1. [Conference]{.pubtype .conf} **UAV-Based Data Gathering Using An Artificial Potential Fields Approach**. C. Y. Tazibt, N. Achir, P. M\"uhlethaler, T. Djamah. *88th IEEE Vehicular Technology Conference, VTC Fall 2018, Chicago, IL, USA, August 27-30, 2018*, 2018. [doi](https://doi.org/10.1109/VTCFALL.2018.8691007)
+1. [Conference]{.pubtype .conf} **UAV-Based Data Gathering Using An Artificial Potential Fields Approach**. C. Y. Tazibt, N. Achir, P. Mühlethaler, T. Djamah. *88th IEEE Vehicular Technology Conference, VTC Fall 2018, Chicago, IL, USA, August 27-30, 2018*, 2018. [doi](https://doi.org/10.1109/VTCFALL.2018.8691007)
 1. [Conference]{.pubtype .conf} **Maximizing Mobiles Energy Saving Through Tasks Optimal Offloading Placement in two-tier Cloud**. H. Mazouzi, N. Achir, K. Boussetta. *Proceedings of the 21st ACM International Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems, MSWiM 2018, Montreal, QC, Canada, October 28 - November 02, 2018*, 2018. [doi](https://doi.org/10.1145/3242102.3242133)
 1. [Conference]{.pubtype .conf} **End-to-End Efficient Heuristic Algorithm for 5G Network Slicing**. A. Kammoun, N. Tabbane, G. Diaz, A. Dandoush, N. Achir. *32nd IEEE International Conference on Advanced Information Networking and Applications, AINA 2018, Krakow, Poland, May 16-18, 2018*, 2018. [doi](https://doi.org/10.1109/AINA.2018.00065)
-1. [Conference]{.pubtype .conf} **Drones path planning for WSN data gathering: A column generation heuristic approach**. M. Garraffa, M. Bekhti, L. L\'etocart, N. Achir, K. Boussetta. *2018 IEEE Wireless Communications and Networking Conference, WCNC 2018, Barcelona, Spain, April 15-18, 2018*, 2018. [doi](https://doi.org/10.1109/WCNC.2018.8377391)
+1. [Conference]{.pubtype .conf} **Drones path planning for WSN data gathering: A column generation heuristic approach**. M. Garraffa, M. Bekhti, L. Létocart, N. Achir, K. Boussetta. *2018 IEEE Wireless Communications and Networking Conference, WCNC 2018, Barcelona, Spain, April 15-18, 2018*, 2018. [doi](https://doi.org/10.1109/WCNC.2018.8377391)
 1. [Conference]{.pubtype .conf} **Admission Control Algorithm for Network Slicing Management in SDN-NFV Environment**. A. Kammoun, N. Tabbane, G. Diaz, N. Achir. *6th International Conference on Multimedia Computing and Systems, ICMCS 2018, Rabat, Morocco, May 10-12, 2018*, 2018. [doi](https://doi.org/10.1109/ICMCS.2018.8525945)
-1. [Conference]{.pubtype .conf} **A Collaborative Environment Perception Approach for Vehicular Ad Hoc Networks**. S. Ingrachen, N. Achir, P. M\"uhlethaler, T. Djamah, A. Berqia. *88th IEEE Vehicular Technology Conference, VTC Fall 2018, Chicago, IL, USA, August 27-30, 2018*, 2018. [doi](https://doi.org/10.1109/VTCFALL.2018.8690995)
+1. [Conference]{.pubtype .conf} **A Collaborative Environment Perception Approach for Vehicular Ad Hoc Networks**. S. Ingrachen, N. Achir, P. Mühlethaler, T. Djamah, A. Berqia. *88th IEEE Vehicular Technology Conference, VTC Fall 2018, Chicago, IL, USA, August 27-30, 2018*, 2018. [doi](https://doi.org/10.1109/VTCFALL.2018.8690995)
 
 ## 2017
 
 ### Conference & workshop papers
 1. [Conference]{.pubtype .conf} **Wireless sensor network clustering for UAV-based data gathering**. C. Y. Tazibt, M. Bekhti, T. Djamah, N. Achir, K. Boussetta. *2017 Wireless Days, Porto, Portugal, March 29-31, 2017*, 2017. [doi](https://doi.org/10.1109/WD.2017.7918154)
-1. [Conference]{.pubtype .conf} **Swarm of Networked Drones for Video Detection of Intrusions**. M. Bekhti, N. Achir, K. Boussetta. *Wireless Internet - 10th International Conference, WiCON 2017, Tianjin, China, December 16-17, 2017, Proceedings*, 2017. [doi](https://doi.org/10.1007/978-3-319-90802-1\_19)
-1. [Conference]{.pubtype .conf} **Optimized spatial CSMA for VANETs: A comparative study using a simple stochastic model and simulation results**. Y. Bouchaala, P. M\"uhlethaler, O. Shagdar, N. Achir. *14th IEEE Annual Consumer Communications \& Networking Conference, CCNC 2017, Las Vegas, NV, USA, January 8-11, 2017*, 2017. [doi](https://doi.org/10.1109/CCNC.2017.7983122)
-1. [Conference]{.pubtype .conf} **Evaluating the gain of directional antennas in linear VANETs using stochastic geometry**. P. M\"uhlethaler, Y. Bouchaala, O. Shagdar, N. Achir. *International Conference on Performance Evaluation and Modeling in Wired and Wireless Networks, PEMWN 2017, Paris, France, November 28-30, 2017*, 2017. [doi](https://doi.org/10.23919/PEMWN.2017.8308021)
+1. [Conference]{.pubtype .conf} **Swarm of Networked Drones for Video Detection of Intrusions**. M. Bekhti, N. Achir, K. Boussetta. *Wireless Internet - 10th International Conference, WiCON 2017, Tianjin, China, December 16-17, 2017, Proceedings*, 2017. [doi](https://doi.org/10.1007/978-3-319-90802-1_19)
+1. [Conference]{.pubtype .conf} **Optimized spatial CSMA for VANETs: A comparative study using a simple stochastic model and simulation results**. Y. Bouchaala, P. Mühlethaler, O. Shagdar, N. Achir. *14th IEEE Annual Consumer Communications & Networking Conference, CCNC 2017, Las Vegas, NV, USA, January 8-11, 2017*, 2017. [doi](https://doi.org/10.1109/CCNC.2017.7983122)
+1. [Conference]{.pubtype .conf} **Evaluating the gain of directional antennas in linear VANETs using stochastic geometry**. P. Mühlethaler, Y. Bouchaala, O. Shagdar, N. Achir. *International Conference on Performance Evaluation and Modeling in Wired and Wireless Networks, PEMWN 2017, Paris, France, November 28-30, 2017*, 2017. [doi](https://doi.org/10.23919/PEMWN.2017.8308021)
 1. [Conference]{.pubtype .conf} **Drone Package Delivery: A Heuristic approach for UAVs path planning and tracking**. M. Bekhti, N. Achir, K. Boussetta, M. Abdennebi. *EAI Endorsed Transactions on Internet of Things*, 2017. [doi](https://doi.org/10.4108/eai.31-8-2017.153048)
-1. [Conference]{.pubtype .conf} **Assessment of multi-UAVs tracking for data gathering**. M. Bekhti, M. Garraffa, N. Achir, K. Boussetta, L. L\'etocart. *13th International Wireless Communications and Mobile Computing Conference, IWCMC 2017, Valencia, Spain, June 26-30, 2017*, 2017. [doi](https://doi.org/10.1109/IWCMC.2017.7986423)
-1. [Conference]{.pubtype .conf} **Analysis of the IEEE 802.11 EDCF scheme for broadcast traffic: Application for VANETs**. Y. Bouchaala, P. M\"uhlethaler, N. Achir. *2017 Wireless Days, Porto, Portugal, March 29-31, 2017*, 2017. [doi](https://doi.org/10.1109/WD.2017.7918156)
+1. [Conference]{.pubtype .conf} **Assessment of multi-UAVs tracking for data gathering**. M. Bekhti, M. Garraffa, N. Achir, K. Boussetta, L. Létocart. *13th International Wireless Communications and Mobile Computing Conference, IWCMC 2017, Valencia, Spain, June 26-30, 2017*, 2017. [doi](https://doi.org/10.1109/IWCMC.2017.7986423)
+1. [Conference]{.pubtype .conf} **Analysis of the IEEE 802.11 EDCF scheme for broadcast traffic: Application for VANETs**. Y. Bouchaala, P. Mühlethaler, N. Achir. *2017 Wireless Days, Porto, Portugal, March 29-31, 2017*, 2017. [doi](https://doi.org/10.1109/WD.2017.7918156)
 
 ## 2016
 
 ### Conference & workshop papers
+1. [Conference]{.pubtype .conf} **Unmanned Aerial Vehicles Path Planning for Area Monitoring**. I. Khoufi, P. Minet, N. Achir. *PEMWN 2016 : The 5th IFIP International Conference on Performance Evaluation and Modeling in Wired and Wireless Networks*, 2016. [pdf](https://inria.hal.science/hal-01410071v1/file/PEMWN.pdf)
 1. [Conference]{.pubtype .conf} **Path planning of unmanned aerial vehicles with terrestrial wireless network tracking**. M. Bekhti, M. Abdennebi, N. Achir, K. Boussetta. *2016 Wireless Days, WD 2016, Toulouse, France, March 23-25, 2016*, 2016. [doi](https://doi.org/10.1109/WD.2016.7461521)
-1. [Conference]{.pubtype .conf} **Optimisation of spatial CSMA using a simple stochastic geometry model for 1D and 2D networks**. N. Achir, Y. Bouchaala, P. M\"uhlethaler, O. Shagdar. *2016 International Wireless Communications and Mobile Computing Conference (IWCMC), Paphos, Cyprus, September 5-9, 2016*, 2016. [doi](https://doi.org/10.1109/IWCMC.2016.7577118)
-1. [Conference]{.pubtype .conf} **Comparison of spatial aloha and CSMA using simple stochastic geometry models for 1D and 2D networks**. N. Achir, Y. Bouchaala, P. M\"uhlethaler, O. Shagdar. *23rd International Conference on Telecommunications, ICT 2016, Thessaloniki, Greece, May 16-18, 2016*, 2016. [doi](https://doi.org/10.1109/ICT.2016.7500470)
+1. [Conference]{.pubtype .conf} **Optimisation of spatial CSMA using a simple stochastic geometry model for 1D and 2D networks**. N. Achir, Y. Bouchaala, P. Mühlethaler, O. Shagdar. *2016 International Wireless Communications and Mobile Computing Conference (IWCMC), Paphos, Cyprus, September 5-9, 2016*, 2016. [doi](https://doi.org/10.1109/IWCMC.2016.7577118)
+1. [Conference]{.pubtype .conf} **Comparison of spatial aloha and CSMA using simple stochastic geometry models for 1D and 2D networks**. N. Achir, Y. Bouchaala, P. Mühlethaler, O. Shagdar. *23rd International Conference on Telecommunications, ICT 2016, Thessaloniki, Greece, May 16-18, 2016*, 2016. [doi](https://doi.org/10.1109/ICT.2016.7500470)
 1. [Conference]{.pubtype .conf} **Avoiding Collisions by Time Slot Reduction Supporting Voice and Video in 802.11 Networks**. R. A. da Silva, A. Santos, M. Nogueira, K. Boussetta, N. Achir. *2016 IEEE Global Communications Conference, GLOBECOM 2016, Washington, DC, USA, December 4-8, 2016*, 2016. [doi](https://doi.org/10.1109/GLOCOM.2016.7841618)
-1. [Conference]{.pubtype .conf} **A new security games based reaction algorithm against DOS attacks in VANETs**. M. N. Mejri, N. Achir, M. Hamdi. *13th IEEE Annual Consumer Communications \& Networking Conference, CCNC 2016, Las Vegas, NV, USA, January 9-12, 2016*, 2016. [doi](https://doi.org/10.1109/CCNC.2016.7444896)
-1. [Conference]{.pubtype .conf} **A new group Diffie-Hellman key generation proposal for secure VANET communications**. M. N. Mejri, N. Achir, M. Hamdi. *13th IEEE Annual Consumer Communications \& Networking Conference, CCNC 2016, Las Vegas, NV, USA, January 9-12, 2016*, 2016. [doi](https://doi.org/10.1109/CCNC.2016.7444925)
-1. [Conference]{.pubtype .conf} **A Heuristic Path Planning Approach for UAVs Integrating Tracking Support Through Terrestrial Wireless Networks**. M. Bekhti, N. Achir, K. Boussetta, M. Abdennebi. *Smart Objects and Technologies for Social Good - Second International Conference, GOODTECHS 2016, Venice, Italy, November 30 - December 1, 2016, Proceedings*, 2016. [doi](https://doi.org/10.1007/978-3-319-61949-1\_23)
+1. [Conference]{.pubtype .conf} **A simple Stochastic Geometry Model to test a simple adaptive CSMA Protocol: Application for VANETs**. P. Mühlethaler, Y. Bouchaala, O. Shagdar, N. Achir. *Proceedings of the 5th IFIP International Conference on Performance Evaluation and Modeling in Wired and Wireless Networks*, 2016. [pdf](https://hal.science/hal-01412607v1/file/muhlethaler_pemwn16.pdf)
+1. [Conference]{.pubtype .conf} **A new security games based reaction algorithm against DOS attacks in VANETs**. M. N. Mejri, N. Achir, M. Hamdi. *13th IEEE Annual Consumer Communications & Networking Conference, CCNC 2016, Las Vegas, NV, USA, January 9-12, 2016*, 2016. [doi](https://doi.org/10.1109/CCNC.2016.7444896)
+1. [Conference]{.pubtype .conf} **A new group Diffie-Hellman key generation proposal for secure VANET communications**. M. N. Mejri, N. Achir, M. Hamdi. *13th IEEE Annual Consumer Communications & Networking Conference, CCNC 2016, Las Vegas, NV, USA, January 9-12, 2016*, 2016. [doi](https://doi.org/10.1109/CCNC.2016.7444925)
+1. [Conference]{.pubtype .conf} **A Heuristic Path Planning Approach for UAVs Integrating Tracking Support Through Terrestrial Wireless Networks**. M. Bekhti, N. Achir, K. Boussetta, M. Abdennebi. *Smart Objects and Technologies for Social Good - Second International Conference, GOODTECHS 2016, Venice, Italy, November 30 - December 1, 2016, Proceedings*, 2016. [doi](https://doi.org/10.1007/978-3-319-61949-1_23)
 
 ## 2015
 
 ### Journal articles
-1. [Journal]{.pubtype .journal} **WLAN planning: Separate and joint optimization of both access point placement and channel assignment**. A. Farsi, N. Achir, K. Boussetta. *Ann. des T\'el\'ecommunications*, 2015. [doi](https://doi.org/10.1007/S12243-014-0447-2)
+1. [Journal]{.pubtype .journal} **WLAN planning: Separate and joint optimization of both access point placement and channel assignment**. A. Farsi, N. Achir, K. Boussetta. *Ann. des Télécommunications*, 2015. [doi](https://doi.org/10.1007/S12243-014-0447-2)
 
 ## 2014
 
@@ -145,9 +178,9 @@ format:
 1. [Journal]{.pubtype .journal} **Planning and Deployment of Wireless Sensor Networks**. R. Boutaba, N. Achir, M. St-Hilaire, E. F. Nakamura. *Int. J. Distributed Sens. Networks*, 2014. [doi](https://doi.org/10.1155/2014/198139)
 
 ### Conference & workshop papers
-1. [Conference]{.pubtype .conf} **Optimized broadcast scheme for mobile ad hoc networks**. A. Amari, N. Achir, P. M\"uhlethaler, A. Laouiti. *IEEE Wireless Communications and Networking Conference, WCNC 2014, Istanbul, Turkey, April 6-9, 2014*, 2014. [doi](https://doi.org/10.1109/WCNC.2014.6952817)
-1. [Conference]{.pubtype .conf} **Optimal sinks deployment and packet scheduling for Wireless Sensor Networks**. N. Achir, P. M\"uhlethaler. *2014 IFIP Wireless Days, WD 2014, Rio de Janeiro, Brazil, November 12-14, 2014*, 2014. [doi](https://doi.org/10.1109/WD.2014.7020827)
-1. [Conference]{.pubtype .conf} **Massive MIMO cooperative communications for wireless sensor networks: Throughput and energy efficiency analysis**. N. Achir, M. Debbah, P. M\"uhlethaler. *25th IEEE Annual International Symposium on Personal, Indoor, and Mobile Radio Communication, PIMRC 2014, Washington DC, USA, September 2-5, 2014*, 2014. [doi](https://doi.org/10.1109/PIMRC.2014.7136234)
+1. [Conference]{.pubtype .conf} **Optimized broadcast scheme for mobile ad hoc networks**. A. Amari, N. Achir, P. Mühlethaler, A. Laouiti. *IEEE Wireless Communications and Networking Conference, WCNC 2014, Istanbul, Turkey, April 6-9, 2014*, 2014. [doi](https://doi.org/10.1109/WCNC.2014.6952817)
+1. [Conference]{.pubtype .conf} **Optimal sinks deployment and packet scheduling for Wireless Sensor Networks**. N. Achir, P. Mühlethaler. *2014 IFIP Wireless Days, WD 2014, Rio de Janeiro, Brazil, November 12-14, 2014*, 2014. [doi](https://doi.org/10.1109/WD.2014.7020827)
+1. [Conference]{.pubtype .conf} **Massive MIMO cooperative communications for wireless sensor networks: Throughput and energy efficiency analysis**. N. Achir, M. Debbah, P. Mühlethaler. *25th IEEE Annual International Symposium on Personal, Indoor, and Mobile Radio Communication, PIMRC 2014, Washington DC, USA, September 2-5, 2014*, 2014. [doi](https://doi.org/10.1109/PIMRC.2014.7136234)
 
 ## 2013
 
@@ -160,10 +193,10 @@ format:
 1. [Journal]{.pubtype .journal} **Foreword to the special issue on wireless network: from home to backbone**. N. Achir, H. Gacanin, O. C. M. B. Duarte. *Telecommun. Syst.*, 2012. [doi](https://doi.org/10.1007/S11235-011-9418-3)
 
 ### Conference & workshop papers
-1. [Conference]{.pubtype .conf} **Vehicular Ad-hoc Networks using slotted Aloha: Point-to-point, emergency and broadcast communications**. B. Blaszczyszyn, P. M\"uhlethaler, N. Achir. *Proceedings of the IFIP Wireless Days Conference 2012, Ireland, November 21-23, 2012*, 2012. [doi](https://doi.org/10.1109/WD.2012.6402813)
+1. [Conference]{.pubtype .conf} **Vehicular Ad-hoc Networks using slotted Aloha: Point-to-point, emergency and broadcast communications**. B. Blaszczyszyn, P. Mühlethaler, N. Achir. *Proceedings of the IFIP Wireless Days Conference 2012, Ireland, November 21-23, 2012*, 2012. [doi](https://doi.org/10.1109/WD.2012.6402813)
 1. [Conference]{.pubtype .conf} **Three-phase heuristic algorithm for Wireless LAN planning**. A. Farsi, N. Achir, K. Boussetta. *2012 IEEE Wireless Communications and Networking Conference, WCNC 2012, Paris, France, April 1-4, 2012*, 2012. [doi](https://doi.org/10.1109/WCNC.2012.6214176)
-1. [Conference]{.pubtype .conf} **Backhaul Topology Design and Weighted Max-Min Fair Capacity Allocation in Wireless Mesh Networks**. A. Farsi, N. Achir, K. Boussetta, G. Diaz, A. Gomez. *Advanced Infocomm Technology - 5th IEEE International Conference, ICAIT 2012, Paris, France, July 25-27, 2012. Revised Papers*, 2012. [doi](https://doi.org/10.1007/978-3-642-38227-7\_32)
-1. [Conference]{.pubtype .conf} **Adaptive Contention Window for Zone-Based Dissemination of Vehicular Traffic**. A. Gomez, G. Diaz, K. Boussetta, N. Achir, A. Farsi. *Advanced Infocomm Technology - 5th IEEE International Conference, ICAIT 2012, Paris, France, July 25-27, 2012. Revised Papers*, 2012. [doi](https://doi.org/10.1007/978-3-642-38227-7\_35)
+1. [Conference]{.pubtype .conf} **Backhaul Topology Design and Weighted Max-Min Fair Capacity Allocation in Wireless Mesh Networks**. A. Farsi, N. Achir, K. Boussetta, G. Diaz, A. Gomez. *Advanced Infocomm Technology - 5th IEEE International Conference, ICAIT 2012, Paris, France, July 25-27, 2012. Revised Papers*, 2012. [doi](https://doi.org/10.1007/978-3-642-38227-7_32)
+1. [Conference]{.pubtype .conf} **Adaptive Contention Window for Zone-Based Dissemination of Vehicular Traffic**. A. Gomez, G. Diaz, K. Boussetta, N. Achir, A. Farsi. *Advanced Infocomm Technology - 5th IEEE International Conference, ICAIT 2012, Paris, France, July 25-27, 2012. Revised Papers*, 2012. [doi](https://doi.org/10.1007/978-3-642-38227-7_35)
 
 ## 2011
 
@@ -175,7 +208,7 @@ format:
 1. [Conference]{.pubtype .conf} **Use case description of VPAIR: Virtual Police Agents for traffic guidance**. A. Gomez, G. Diaz, K. Boussetta, N. Achir. *Global Information Infrastructure Symposium - GIIS 2011*, 2011. [doi](https://doi.org/10.1109/GIIS.2011.6026704)
 1. [Conference]{.pubtype .conf} **Heuristic approaches for access points deployment and Frequency Assignment in WLANs**. A. Farsi, N. Achir, K. Boussetta. *Global Information Infrastructure Symposium - GIIS 2011*, 2011. [doi](https://doi.org/10.1109/GIIS.2011.6026713)
 1. [Conference]{.pubtype .conf} **Effects of packetization delay on multiplayer gaming experience over ad hoc networks**. K. Boussetta, A. Kaiser, N. Achir. *Proceedings of the IFIP Wireless Days Conference 2011, Niagara Falls, ON, Canada, October 10-12, 2011*, 2011. [doi](https://doi.org/10.1109/WD.2011.6098224)
-1. [Conference]{.pubtype .conf} **An Energy-Delay Routing Protocol for Video Games over Multihops Ad Hoc Networks**. A. Kaiser, K. Boussetta, N. Achir. *Ad Hoc Networks - Third International ICST Conference, ADHOCNETS 2011, Paris, France, September 21-23, 2011, Revised Selected Papers*, 2011. [doi](https://doi.org/10.1007/978-3-642-29096-1\_14)
+1. [Conference]{.pubtype .conf} **An Energy-Delay Routing Protocol for Video Games over Multihops Ad Hoc Networks**. A. Kaiser, K. Boussetta, N. Achir. *Ad Hoc Networks - Third International ICST Conference, ADHOCNETS 2011, Paris, France, September 21-23, 2011, Revised Selected Papers*, 2011. [doi](https://doi.org/10.1007/978-3-642-29096-1_14)
 
 ## 2010
 
@@ -202,9 +235,12 @@ format:
 
 ## 2008
 
+### Journal articles
+1. [Journal]{.pubtype .journal} **A Mesh-Based Sensors Deployment Method For Water Quality Monitoring**. N. Aitsaadi, N. Achir, K. Boussetta. *Sea technology*, 2008.
+
 ### Conference & workshop papers
 1. [Conference]{.pubtype .conf} **Heuristic Deployment to Achieve Both Differentiated Detection and Connectivity in WSN**. N. Aitsaadi, N. Achir, K. Boussetta, G. Pujolle. *Proceedings of the 67th IEEE Vehicular Technology Conference, VTC Spring 2008, 11-14 May 2008, Singapore*, 2008. [doi](https://doi.org/10.1109/VETECS.2008.38)
-1. [Conference]{.pubtype .conf} **Content-Aware ARQ for H.264 Streaming in UTRAN**. S. Benayoune, N. Achir, K. Boussetta, K. Chen. *WCNC 2008, IEEE Wireless Communications \& Networking Conference, March 31 2008 - April 3 2008, Las Vegas, Nevada, USA, Conference Proceedings*, 2008. [doi](https://doi.org/10.1109/WCNC.2008.348)
+1. [Conference]{.pubtype .conf} **Content-Aware ARQ for H.264 Streaming in UTRAN**. S. Benayoune, N. Achir, K. Boussetta, K. Chen. *WCNC 2008, IEEE Wireless Communications & Networking Conference, March 31 2008 - April 3 2008, Las Vegas, Nevada, USA, Conference Proceedings*, 2008. [doi](https://doi.org/10.1109/WCNC.2008.348)
 1. [Conference]{.pubtype .conf} **Bandwidth partitioning for Mobile WiMAX service provisioning**. S. Khemiri, K. Boussetta, N. Achir. *1st IFIP Wireless Days, WD 2008, Dubai, UAE, November 24-27, 2008*, 2008. [doi](https://doi.org/10.1109/WD.2008.4812926)
 1. [Conference]{.pubtype .conf} **A Tabu Search Approach for Differentiated Sensor Network Deployment**. N. Aitsaadi, N. Achir, K. Khaled, G. Pujolle. *5th IEEE Consumer Communications and Networking Conference, CCNC 2008, Las Vegas, NV, USA, January 10-12, 2008*, 2008. [doi](https://doi.org/10.1109/CCNC08.2007.43)
 1. [Conference]{.pubtype .conf} **A gradient approach for differentiated wireless sensor network deployment**. N. Aitsaadi, N. Achir, K. Boussetta, B. Gavish. *1st IFIP Wireless Days, WD 2008, Dubai, UAE, November 24-27, 2008*, 2008. [doi](https://doi.org/10.1109/WD.2008.4812925)
@@ -213,11 +249,11 @@ format:
 
 ### Conference & workshop papers
 1. [Conference]{.pubtype .conf} **WiMax bandwidth provisioning service to residential customers**. S. Khemiri, K. Boussetta, N. Achir, G. Pujolle. *9th IFIP International Conference on Mobile Wireless Communications Networks, MWCN 2007, Cork, Ireland, 19-21 September, 2007*, 2007. [doi](https://doi.org/10.1109/ICMWCN.2007.4668192)
-1. [Conference]{.pubtype .conf} **Optimal Call Admission Control for an IEEE 802.16 Wireless Metropolitan Area Network**. S. Khemiri, K. Boussetta, N. Achir, G. Pujolle. *Network Control and Optimization, First EuroFGI International Conference, NET-COOP 2007, Avignon, France, June 5-7, 2007, Proceedings*, 2007. [doi](https://doi.org/10.1007/978-3-540-72709-5\_11)
+1. [Conference]{.pubtype .conf} **Optimal Call Admission Control for an IEEE 802.16 Wireless Metropolitan Area Network**. S. Khemiri, K. Boussetta, N. Achir, G. Pujolle. *Network Control and Optimization, First EuroFGI International Conference, NET-COOP 2007, Avignon, France, June 5-7, 2007, Proceedings*, 2007. [doi](https://doi.org/10.1007/978-3-540-72709-5_11)
 1. [Conference]{.pubtype .conf} **Optimal Call Admission Control for an IEEE 802.16 Wireless Metropolitan Area Network**. S. Khemiri, K. Boussetta, N. Achir, G. Pujolle. *Network Control and Optimization*, 2007.
-1. [Conference]{.pubtype .conf} **M\'ecanismes de gestion de la bande passante pour les r\'eseaux WiMAX**. S. Khemiri, K. Boussetta, N. Achir, G. Pujolle. *8\`eme Colloque Francophone de Gestion de R\'eseaux et de Services, GRES 2007*, 2007.
+1. [Conference]{.pubtype .conf} **Mécanismes de gestion de la bande passante pour les réseaux WiMAX**. S. Khemiri, K. Boussetta, N. Achir, G. Pujolle. *8ème Colloque Francophone de Gestion de Réseaux et de Services, GRES 2007*, 2007.
+1. [Conference]{.pubtype .conf} **Déploiement Différencié des Réseaux de Capteurs**. N. Aitsaadi, N. Achir, K. Boussetta, G. Pujolle. *GRES 2007 - 8ème Colloque Francophone de Gestion de Réseaux et de Services*, 2007.
 1. [Conference]{.pubtype .conf} **Differentiated Underwater Sensor Network Deployment**. N. Aitsaadi, N. Achir, K. Boussetta, G. Pujolle. *OCEANS 2007 - Europe*, 2007. [doi](https://doi.org/10.1109/OCEANSE.2007.4302456)
-1. [Conference]{.pubtype .conf} **D\'eploiement Diff\'erenci\'e des R\'eseaux de Capteurs**. N. Aitsaadi, N. Achir, K. Boussetta, G. Pujolle. *GRES 2007 - 8\`eme Colloque Francophone de Gestion de R\'eseaux et de Services*, 2007.
 1. [Conference]{.pubtype .conf} **Assessment of MANET broadcast schemes in the application context of multiplayer video games**. A. Sardouk, S. Senouci, N. Achir, K. Boussetta. *Proceedings of the 6th Workshop on Network and System Support for Games, NETGAMES 2007, Melbourne, Australia, September 19-20, 2007*, 2007. [doi](https://doi.org/10.1145/1326257.1326267)
 1. [Conference]{.pubtype .conf} **A study of H.264/AVC robustness over a wireless link**. S. Benayoune, N. Achir, K. Boussetta, K. Chen. *9th International Symposium on Signal Processing and Its Applications, ISSPA 2007, Sharjah, United Arab Emirates, February 12-15, 2007*, 2007. [doi](https://doi.org/10.1109/ISSPA.2007.4555558)
 1. [Conference]{.pubtype .conf} **A Markov Decision Model for Optimal CAC in IEEE 802.16**. K. Boussetta, N. Achir, S. Khemiri. *Networking and Electronic Commerce Research Conference (NAEC)*, 2007.
@@ -225,8 +261,9 @@ format:
 ## 2006
 
 ### Conference & workshop papers
-1. [Conference]{.pubtype .conf} **Performances des m\'ecanismes de robustesse de H.264/AVC sur un lien sans fil**. S. Benayoune, N. Achir, K. Boussetta, K. Chen. *Colloque Francophone sur l'Ing\'enierie des Protocoles - CFIP 2006*, 2006. [pdf](https://inria.hal.science/inria-00110261/file/CFIP-ID-59.pdf)
-1. [Conference]{.pubtype .conf} **Modeling Data to Management Dynamic Services Deployment in Autonomic Networks**. G. Diaz, N. Achir, K. Chen. *2006 2nd International Conference on Information \& Communication Technologies*, 2006. [doi](https://doi.org/10.1109/ICTTA.2006.1684966)
+1. [Conference]{.pubtype .conf} **Underwater Sensor Network Deployment for Water Quality Monitoring**. N. Ait Saadi, N. Achir, K. Boussetta, G. Pujolle. *The First ACM International Workshop on UnderWater Networks, WUWNet 2006*, 2006.
+1. [Conference]{.pubtype .conf} **Performances des mécanismes de robustesse de H.264/AVC sur un lien sans fil**. S. Benayoune, N. Achir, K. Boussetta, K. Chen. *Colloque Francophone sur l'Ingénierie des Protocoles - CFIP 2006*, 2006. [pdf](https://inria.hal.science/inria-00110261/file/CFIP-ID-59.pdf)
+1. [Conference]{.pubtype .conf} **Modeling Data to Management Dynamic Services Deployment in Autonomic Networks**. G. Diaz, N. Achir, K. Chen. *2006 2nd International Conference on Information & Communication Technologies*, 2006. [doi](https://doi.org/10.1109/ICTTA.2006.1684966)
 
 ## 2005
 
@@ -236,20 +273,20 @@ format:
 ## 2004
 
 ### Journal articles
-1. [Journal]{.pubtype .journal} **Une nouvelle architecture de gestion de r\'eseaux DiffServ bas\'ee sur la technologie de r\'eseau actif et la gestion \`a base de r\`egles**. M. Fonseca, N. Agoulmine, Y. Ghamri-Doudane, N. Achir, G. Pujolle. *Ann. des T\'el\'ecommunications*, 2004. [doi](https://doi.org/10.1007/BF03179688)
-1. [Journal]{.pubtype .journal} **Une nouvelle architecture de contr\^ole de r\'eseaux DiffServ bas\'ee sur la technologie r\'eseau actif et les politiques**. M. S. Fonseca, N. Agoulmine, Y. Ghamri Doudane, N. Achir, G. Pujolle. *Annals of Telecommunications - annales des t\'el\'ecommunications*, 2004. [doi](https://doi.org/10.1007/BF03179688)
+1. [Journal]{.pubtype .journal} **Une nouvelle architecture de gestion de réseaux DiffServ basée sur la technologie de réseau actif et la gestion à base de règles**. M. Fonseca, N. Agoulmine, Y. Ghamri-Doudane, N. Achir, G. Pujolle. *Ann. des Télécommunications*, 2004. [doi](https://doi.org/10.1007/BF03179688)
+1. [Journal]{.pubtype .journal} **Une nouvelle architecture de contrôle de réseaux DiffServ basée sur la technologie réseau actif et les politiques**. M. S. Fonseca, N. Agoulmine, Y. Ghamri Doudane, N. Achir, G. Pujolle. *Annals of Telecommunications - annales des télécommunications*, 2004. [doi](https://doi.org/10.1007/BF03179688)
 
 ## 2003
 
 ### Conference & workshop papers
 1. [Conference]{.pubtype .conf} **Object-based unequal loss protection for multiobject video delivery**. N. Achir, K. Salamation, G. Pujolle. *Proceedings EC-VIP-MC 2003. 4th EURASIP Conference focused on Video/Image Processing and Multimedia Communications (IEEE Cat. No.03EX667)*, 2003. [doi](https://doi.org/10.1109/VIPMC.2003.1220481)
 1. [Conference]{.pubtype .conf} **Network-based adaptation for MPEG-4 multicast video delivery**. N. Achir, G. Pujolle. *10th International Conference on Telecommunications, 2003. ICT 2003.*, 2003. [doi](https://doi.org/10.1109/ICTEL.2003.1191648)
-1. [Conference]{.pubtype .conf} **Multi-Object Video Rate Control**. N. Achir, G. Pujolle. *Network Control and Engineering for QoS, Security and Mobility II, IFIP TC6 / WG6.2 \& WG6.7 Conference on Network Control and Engineering for QoS (Net-Con 2003), October 13-15, 2003, Muscat, Oman*, 2003.
+1. [Conference]{.pubtype .conf} **Multi-Object Video Rate Control**. N. Achir, G. Pujolle. *Network Control and Engineering for QoS, Security and Mobility II, IFIP TC6 / WG6.2 & WG6.7 Conference on Network Control and Engineering for QoS (Net-Con 2003), October 13-15, 2003, Muscat, Oman*, 2003.
 
 ## 2002
 
 ### Conference & workshop papers
-1. [Conference]{.pubtype .conf} **Active Technology as an Efficient Approach to Control DiffServ Networks: The DACA Architecture**. N. Achir, N. Agoulmine, M. Fonseca, Y. Ghamri-Doudane, G. Pujolle. *Management of Multimedia on the Internet, 5th IFIP/IEEE International Conference on Management of Multimedia Networks and Services, MMNS 2002, Santa Barbara, CA, USA, October 6-9, 2002, Proceedings*, 2002. [doi](https://doi.org/10.1007/3-540-45812-3\_14)
+1. [Conference]{.pubtype .conf} **Active Technology as an Efficient Approach to Control DiffServ Networks: The DACA Architecture**. N. Achir, N. Agoulmine, M. Fonseca, Y. Ghamri-Doudane, G. Pujolle. *Management of Multimedia on the Internet, 5th IFIP/IEEE International Conference on Management of Multimedia Networks and Services, MMNS 2002, Santa Barbara, CA, USA, October 6-9, 2002, Proceedings*, 2002. [doi](https://doi.org/10.1007/3-540-45812-3_14)
 1. [Conference]{.pubtype .conf} **Active Technology as an Efficient Approach to Control DiffServ Networks: The DACA Architecture**. N. Achir, N. Agoulmine, M. Fonseca, Y. Ghamri-Doudane, G. Pujolle. *Management of Multimedia on the Internet*, 2002.
 
 ## 2000
@@ -258,7 +295,13 @@ format:
 1. [Journal]{.pubtype .journal} **Active Networking System Evaluation: a Pratical Experience**. N. Achir, M. Fonseca, Y. Ghamri-Doudane, N. Agoulmine, A. Mehaoua. *Networking and Information Systems Journal*, 2000.
 1. [Journal]{.pubtype .journal} **Active bandwidth sharing for multi-layered video in multi-source environments**. N. Achir, M. Dias de Amorim, O. C. Muniz Bandeira Duarte, G. Pujolle. *Network Information System Journal*, 2000.
 
+### Conference & workshop papers
+1. [Conference]{.pubtype .conf} **Active Networking as an Efficient Approach to Deploy and Manage Multimedia Services**. N. Agoulmine, N. Achir, M. Fonseca, Y. Ghamri-Doudane, A. Mehaoua. *HP-OVUA'2000*, 2000.
+
 <!-- /references -->
+
+
+
 
 
 

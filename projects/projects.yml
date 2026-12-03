@@ -1,8 +1,27 @@
+- title: La Poste -- BLE-based parcel localization and trajectory inference in sorting centers
+  description: >
+    Research collaboration with La Poste and the Inria Foundation. The objective is to transfer the MITIK methods (privacy-preserving passive sensing, bounded trajectory inference) to Bluetooth Low Energy signals in the operational industrial environment of La Poste, through an indoor BLE tag localization and tracking platform.
+    Role: scientific lead (Inria side) and co-supervision of the research engineer.
+  categories: [2026 -- 2028]
+
+- title: BUBBLE-BLUE -- Smartphone-based private multi-hop Bluetooth networks
+  description: >
+    Industrial research collaboration with Qualcomm. The objective is to implement and evaluate BUBBLE-BLUE, secure and anonymous Bluetooth Low Energy communication bubbles that operate without any cellular or data network (end-to-end encryption, anonymous neighbor discovery, multi-hop forwarding), on Qualcomm-based embedded platforms.
+    Role: scientific lead (Inria side) and supervision of the research engineer.
+  categories: ["2026"]
+
+- title: LearnNet -- Learning Networks (Inria--Nokia Bell Labs Challenge)
+  description: >
+    The learning networks framework is a new paradigm at the crossroads of networking and machine learning. The objective is twofold: to revolutionize network protocol design from the perspective of machine learning applications, and to use machine learning to improve network management itself.
+    Role: co-supervision of a postdoc with the Inria NEO team and Nokia Bell Labs.
+  categories: [2024 -- 2026]
+
 - title: NAI -- Networks Architecture & Infrastructure and Networks, Cloud, & Sensing Convergence
-  path: https://pepr-futurenetworks.fr/projet/nai/ 
+  path: https://pepr-futurenetworks.fr/projet/nai/
   image: images/PEPR-NF-NAI.jpg
   description: >
     The NAI project designs agile, resource-efficient architectures that merge network, cloud, and sensing capabilities for 5G and 6G. It enables a seamless continuum from edge devices to data centers using advanced orchestration, network slicing, and non-terrestrial integration. This framework supports diverse high-performance applications like Industry 4.0, smart mobility, and digital twins.
+    Role: co-direction of a PhD student and co-supervision of two postdoctoral researchers.
   categories: [2023-07-01 -- 2029-06-30]
   #date: 2023-01-01
 - title: FITNESS -- From IoT breakthroughs to Network Enhanced ServiceS
@@ -10,6 +29,7 @@
   image: images/PEPR-NF-FITNESS.jpg
   description: >
     The FITNESS project develops innovative IoT solutions by optimizing elementary building blocks for massive connectivity, Industry 4.0, and connected transport. It focuses on critical technical constraints such as ultra-low power consumption, high security, and low latency for mission-critical vehicular applications. By ensuring the coexistence of 5G and post-5G protocols, it enables a robust and scalable ecosystem for future digital services.
+    Role: co-lead of the project; coordination of TRiBE's contributions on distributed intelligence across the IoT device--edge--cloud continuum.
   categories: [2023-07-01 -- 2029-06-30]
 #  date: 2024-01-01
 
@@ -18,13 +38,35 @@
   image: images/PEPR-MOBIDEC-MOB-SCI-DAT-FACTORY.jpg
   description: >
     The Mob Sci-Dat Factory builds a shared digital infrastructure to process and analyze heterogeneous mobility data for people and goods. It provides a secure cloud platform with open-source tools to support sustainable decision-making and data sovereignty in French research. This factory aims to unify scientific communities to accelerate the transition toward greener, multimodal transport systems.
+    Role: co-supervision of a postdoc and two research engineers, and collaboration on a PhD thesis.
+  categories: [2023 -- 2027]
 #  categories: [R, Machine Learning, Clustering, Statistical Modelling]
   #date: 2024-04-01
+
+- title: VehiCloud -- How can Vehicles increase Cloud intelligence? (DigiCosme)
+  description: >
+    This PhD project studies what the vehicular cloud is and under which conditions it can help the edge and the cloud in their computing tasks. Partners: SAMOVAR -- IMT and LISN -- Université Paris-Saclay.
+    Role: PhD co-supervisor.
+  categories: [2021 -- 2024]
+
+- title: LINT -- Leveraging federated mobility learning for tactile Internet (STIC-AmSud)
+  description: >
+    The LINT project proposes user trajectory prediction solutions based on federated learning, and uses this knowledge to design MEC resource allocation strategies while preserving user privacy. Partners in France, Brazil, Chile and Argentina.
+    Role: project coordinator.
+  categories: [2022 -- 2024]
 
 - title: MITIK -- Mobility and contact traces from non-intrusive passive measurements
   path: https://project.inria.fr/mitik/
   image: images/ANR-MITIK.jpg
   description: >
     The MITIK project utilizes passive wireless sensors to capture spatiotemporal activity and contact traces from mobile devices without intruding on user privacy. It develops advanced methods for context-aware deployment, data anonymization, and the reconstruction of individual trajectories to model human mobility. This research enables a better understanding of social interactions and spatial usage through scientifically rigorous data collection.
+    Role: co-direction of a PhD student, a research engineer and an intern.
+  categories: [2020 -- 2024]
   #categories: [R, Data Visualization, Environmental Science]
   #date: 2024-07-01
+
+- title: How mobile can a Mobile Edge Computing be? (Inria ADT)
+  description: >
+    Inria Development and Transfer Action. The objective was to set up an experimental platform to evaluate the impact of mobility on applications that use the Mobile Edge Computing concept.
+    Role: project leader.
+  categories: [2020 -- 2022]

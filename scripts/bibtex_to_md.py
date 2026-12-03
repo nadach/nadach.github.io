@@ -2,6 +2,8 @@ import re
 from collections import defaultdict
 
 import bibtexparser
+from bibtexparser.bparser import BibTexParser
+from bibtexparser.customization import convert_to_unicode
 
 CATEGORY_ORDER = [
     ("journal", "Journal articles"),
@@ -58,7 +60,11 @@ def read_bibtex_file(filename) -> dict:
     """Read a BibTeX file and return entries grouped by publication year."""
     with open(filename, "r", encoding="utf-8") as bibtex_file:
         bibtex_str = bibtex_file.read()
-    bib_database = bibtexparser.loads(bibtex_str)
+    # Convert LaTeX accents ({\'e}, \`e, \c{c}...) to Unicode, otherwise they
+    # are shown literally on the page (e.g. "F'elix" instead of "Félix").
+    parser = BibTexParser(common_strings=True)
+    parser.customization = convert_to_unicode
+    bib_database = bibtexparser.loads(bibtex_str, parser=parser)
     entries = bib_database.entries
 
     entries.sort(

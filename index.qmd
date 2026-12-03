@@ -47,11 +47,19 @@ format:
 
 ## Bio
 
-I am a **researcher (HDR)** at [Inria](https://inria.fr/fr), and a member of the [TRiBE](https://team.inria.fr/tribe/) team at Inria Saclay.
+I am an **Inria researcher** (*Chargé de recherche hors classe*, HDR) in the [TRiBE](https://team.inria.fr/tribe/) project-team at the [Inria](https://www.inria.fr/en) centre at Saclay.
 
-I was an **Associate Professor (HDR)** at [Université Sorbonne Paris Nord](https://www.univ-spn.fr/) from 2004 to 2024, where I was fully dedicated to the Engineering School and contributed to training in telecommunications and networks, including responsibilities within the SupGalilée engineering school. Since September 2024, I have joined Inria as a full-time researcher.
+From 2004 to 2024, I was an **Associate Professor** (*Maître de conférences*) at [Université Sorbonne Paris Nord](https://www.univ-spn.fr/), where I was fully dedicated to the Engineering School and contributed to training in telecommunications and networks, including responsibilities within the SupGalilée engineering school. During this period, I also spent two Inria secondments, in the Hipercom2 team (2011--2013) and in the TRiBE team (2019--2021). Since September 2024, I have been a full-time researcher at Inria, on secondment from Université Sorbonne Paris Nord.
 
-My recent research work focuses on two complementary directions: **(i) collecting and analyzing mobility data**, especially through measurements enabled by wireless networks **(ii) resource allocation and computation offloading at the edge**, to support ultra-responsive applications with strong latency and compute constraints. **(iii) Edge AI**, where I study how to bring modern ML to constrained IoT systems by leveraging split computing/split inference and dynamic offloading to nearby edge or cloud resources.
+I received my Ph.D. in Computer Science, Telecommunications and Electronics from Pierre and Marie Curie University in 2003, and my Habilitation to Direct Research (HDR) from Sorbonne Paris Nord University in 2014.
+
+## Research
+
+My research focuses on distributed systems and wireless networks, with a strong emphasis on modeling, algorithms, and experimental validation. After working on the deployment of wireless infrastructures, on data collection and dissemination in mobile networks, and on computation offloading to the edge, my current research is organized around three complementary capabilities:
+
+- **Observing the environment without compromising privacy**: passive, non-intrusive and privacy-preserving Wi-Fi and Bluetooth Low Energy measurements to infer human mobility (on-the-fly pseudonymization, association of randomized MAC addresses, bounded trajectories), and characterization of the residual exposure in mobility datasets.
+- **Mobilizing distributed computing resources**: edge resource allocation and computation offloading, vehicular cloud computing as a complement or alternative to fixed MEC infrastructure, and uncertainty-aware orchestration of mobile computing resources.
+- **Adapting AI models to constrained and heterogeneous devices**: automated model configuration, resource- and mobility-aware federated learning, and split computing / split inference of neural networks (including Vision Transformers) across the device--edge--cloud continuum.
 
 ## Address
 

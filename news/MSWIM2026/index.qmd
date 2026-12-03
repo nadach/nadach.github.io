@@ -1,0 +1,16 @@
+---
+title: "Paper accepted at MSWiM 2026 -- Best Paper Award shortlist"
+description: "Beyond Car Sharing: Uncertainty-Aware Pooling of Vehicular Compute at the Network Edge"
+author: "Wellington Lobato and Nadjib Achir and Aline Carneiro Viana"
+date: "08/13/2026"
+categories: [News]
+featured: true
+---
+
+## Description
+
+Our paper **"Beyond Car Sharing: Uncertainty-Aware Pooling of Vehicular Compute at the Network Edge"** has been accepted at [MSWiM 2026](https://mswimconf.com/2026/), the 28th International ACM Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems, held in Paris, France, October 26--30, 2026. The paper was **shortlisted for the Best Paper Award**.
+
+Connected vehicles increasingly embed AI accelerators, offering a substantial yet volatile source of supplemental compute near the network edge. Unlike provisioned MEC hosts, vehicular resources are highly dynamic: vehicles may leave the cell, become locally occupied, or offer heterogeneous compute capacities. We present SMART, an uncertainty-aware admission mechanism that enables an ETSI Multi-access Edge Computing (MEC) orchestrator to opportunistically exploit vehicular compute under predictive uncertainty. SMART predicts future vehicular capacity with a Bayesian Neural Network and incorporates its calibrated predictive uncertainty into a chance-constrained admission program. Under a compute-only admission model, SMART admits 95.6% of tasks while keeping the median capacity-violation rate at about 0.81%, approaching the performance of a compute-capacity oracle.
+
+The paper is available [here](https://hal.science/hal-05700980).
