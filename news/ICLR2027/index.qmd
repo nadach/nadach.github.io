@@ -1,0 +1,20 @@
+---
+title: "Paper accepted at ICLR 2027"
+description: "Beyond Trajectory Imitation: Behaviorally Aligned Synthetic Mobility Generation"
+author: "Nirhoshan Sivaroopan and Kanchana Thilakarathna and Chamara Madarasingha and Nadjib Achir and Aline C. Viana"
+date: "12/30/2026"
+categories: [News]
+featured: true
+---
+
+## Description
+
+Our paper **"Beyond Trajectory Imitation: Behaviorally Aligned Synthetic Mobility Generation"** has been accepted at [ICLR 2027](https://iclr.cc/Conferences/2027), the 15th International Conference on Learning Representations, to be held in April 2027.
+
+Existing synthetic mobility generators primarily optimize day-level trajectory realism, but realistic trajectories can still misrepresent how an individual moves. We study this missing objective as behaviorally aligned synthetic mobility generation: generating trajectories that realize an explicit multi-scale behavioral specification. We introduce CTGTrace, which represents individuals through 19 persistent characteristics and 16 daily intentions and realizes them through structured spatial generation, multi-day planning, and closed-loop trajectory decoding. Across five heterogeneous mobility populations, CTGTrace achieves a mean normalized request-realization error of 0.175 with correlation r = 0.925, and we compare its synthetic populations with those of eleven published generators. We further show that the framework supports partial specifications, scenario transfer, and generation without an underlying real individual, and release the resulting synthetic dataset and code.
+
+The paper is available [here](https://arxiv.org/abs/2612.44724).
+
+## Collaboration
+
+This is joint work with Nirhoshan Sivaroopan, Kanchana Thilakarathna, Chamara Madarasingha, and Aline C. Viana, in collaboration with the University of Sydney, Australia, and the TRiBE team (Inria).
