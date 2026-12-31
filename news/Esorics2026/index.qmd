@@ -1,5 +1,5 @@
 ---
-title: "Paper accepted at ESORICS 2026 (CORE A)"
+title: "Paper accepted at ESORICS 2026 **(CORE A)**"
 description: "How Behavioral Exposure Reveals Privacy Risks Beyond Location Uniqueness"
 author: "Lucas G. S. Félix and Anne Josiane Kouam and Aline C. Viana and Nadjib Achir and Jussara M. Almeida"
 date: "07/21/2026"

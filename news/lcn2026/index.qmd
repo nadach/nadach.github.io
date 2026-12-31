@@ -1,5 +1,5 @@
 ---
-title: "Paper accepted at LCN 2026 (CORE B)"
+title: "Paper accepted at LCN 2026 **(CORE B)**"
 description: "LIQOS-ViT: Learned Importance guided Quantization with Outlier awareness for Split inference ViTs"
 author: "Amira Dhaouadi and Cédric Adjih and Nadjib Achir"
 date: "07/21/2026"

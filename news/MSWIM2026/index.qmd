@@ -1,5 +1,5 @@
 ---
-title: "Paper accepted at MSWiM 2026 (CORE A) -- Best Paper Award shortlist"
+title: "Paper accepted at MSWiM 2026 **(CORE A)** -- Best Paper Award shortlist"
 description: "Beyond Car Sharing: Uncertainty-Aware Pooling of Vehicular Compute at the Network Edge"
 author: "Wellington Lobato and Nadjib Achir and Aline Carneiro Viana"
 date: "08/13/2026"

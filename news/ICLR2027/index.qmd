@@ -1,5 +1,5 @@
 ---
-title: "Paper accepted at ICLR 2027 (CORE A*)"
+title: "Paper accepted at ICLR 2027 **(CORE A\\*)**"
 description: "Beyond Trajectory Imitation: Behaviorally Aligned Synthetic Mobility Generation"
 author: "Nirhoshan Sivaroopan and Kanchana Thilakarathna and Chamara Madarasingha and Nadjib Achir and Aline C. Viana"
 date: "12/30/2026"
